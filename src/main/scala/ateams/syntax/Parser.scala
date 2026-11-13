@@ -201,11 +201,42 @@ object Parser :
 
   // e.g.: act!fr1,fr2-to1,to2
   // BEFORE: act!to1,to2
-  private def gaction: P[GAct] =
+  private def gaction2: P[GAct] =
     ((varName <* sps) ~ ginOut.?).map {
       case (v, Some(io)) => io(v)
       case (v, None) => GAct.IO(v,Set(),Set()) // to check
     }
+
+  // variation that parses a global action, e.g.,
+  // "fr1,fr2 -> [to1,to2] : act" (out, rich) or
+  // "[fr1,fr2] -> to1,to2 : act" (in, rich) or
+  // "fr1,fr2 -> [_] : act" (out, poor) or
+  // "[_] -> to1,to2 : act" (in, poor) or
+  // "fr1,fr2 -> to1,to2 : act" (in and out)
+  private def gaction: P[GAct] =
+    ( (agLst <* sps <* string("->") <* sps) ~
+      (agLst <* sps <* char(':') <* sps) ~
+      anyName
+    ).map{
+      case (((from,true), (to,true)), act) =>
+        GAct.IO(act,from,to)
+      case (((from,false), (to,true)), act) if to.size == 1 =>
+        GAct.In(act,from,to.head)
+      case (((from,true), (to,false)), act) if from.size == 1 =>
+        GAct.Out(act,from.head,to)
+      case (((from,knownf), (to,knownt)), act) =>
+        def mkp(s:String,kn:Boolean) = if kn then s else s"[$s]"
+        sys.error(s"Unexpected pattern for a global action \"${mkp(from.mkString(", "),knownf)}-${mkp(to.mkString(", "),knownt)}:$act\"")
+    }
+
+  private def agLst: P[(Set[String],Boolean)] =
+    (char('[') *> sps *>
+        (char('_').as(List[String]()) | anyName.repSep(char(',')).map(_.toList))
+        <* sps <* char(']'))
+      .map(lst => (lst.toList.toSet,false)) |
+    anyName.repSep(char(',')).map(lst => (lst.toList.toSet,true)) |
+    char('_')
+      .as((Set[String](),false)) 
 
   private def ginOut: P[String => GAct] =
     (char('?') *> sps *> fromTo)

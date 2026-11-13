@@ -4112,201 +4112,114 @@ function $p_Lateams_syntax_Parser$__gpref__Lcats_parse_Parser__Lcats_parse_Parse
   return $m_Lcats_parse_Parser$().map__Lcats_parse_Parser__F1__Lcats_parse_Parser(this$7, fn)
 }
 function $p_Lateams_syntax_Parser$__gaction__Lcats_parse_Parser($thiz) {
-  var this$1 = $n($n($p_Lateams_syntax_Parser$__varName__Lcats_parse_Parser($thiz)).$less$times__Lcats_parse_Parser0__Lcats_parse_Parser($thiz.Lateams_syntax_Parser$__f_sps));
-  var that = $n($p_Lateams_syntax_Parser$__ginOut__Lcats_parse_Parser($thiz)).$qmark__Lcats_parse_Parser0();
+  var this$1 = $n($n($n($n($p_Lateams_syntax_Parser$__agLst__Lcats_parse_Parser($thiz)).$less$times__Lcats_parse_Parser0__Lcats_parse_Parser($thiz.Lateams_syntax_Parser$__f_sps)).$less$times__Lcats_parse_Parser0__Lcats_parse_Parser($m_Lcats_parse_Parser$().string__T__Lcats_parse_Parser("->"))).$less$times__Lcats_parse_Parser0__Lcats_parse_Parser($thiz.Lateams_syntax_Parser$__f_sps));
+  var that = $n($n($n($p_Lateams_syntax_Parser$__agLst__Lcats_parse_Parser($thiz)).$less$times__Lcats_parse_Parser0__Lcats_parse_Parser($thiz.Lateams_syntax_Parser$__f_sps)).$less$times__Lcats_parse_Parser0__Lcats_parse_Parser($m_Lcats_parse_Parser$().char__C__Lcats_parse_Parser(58))).$less$times__Lcats_parse_Parser0__Lcats_parse_Parser($thiz.Lateams_syntax_Parser$__f_sps);
   $m_Lcats_parse_Parser$();
-  var this$7 = new $c_Lcats_parse_Parser$Impl$Prod(this$1, that);
+  var this$4 = new $c_Lcats_parse_Parser$Impl$Prod(this$1, that);
+  var that$1 = $p_Lateams_syntax_Parser$__anyName__Lcats_parse_Parser($thiz);
+  $m_Lcats_parse_Parser$();
+  var this$13 = new $c_Lcats_parse_Parser$Impl$Prod(this$4, that$1);
   var fn = new $c_sjsr_AnonFunction1(((x$1) => {
     var x$1$1 = $as_T2(x$1);
     if ((x$1$1 !== null)) {
-      var x30 = $as_T($n(x$1$1)._1__O());
-      var x31 = $as_s_Option($n(x$1$1)._2__O());
-      if ((x31 instanceof $c_s_Some)) {
-        var io = $as_F1($n($as_s_Some(x31)).s_Some__f_value);
-        return $as_Lateams_syntax_Program$GAct($n(io).apply__O__O(x30))
-      };
-      var x = $m_s_None$();
-      if ((x === x31)) {
-        var this$4 = $n($m_s_Predef$().s_Predef$__f_Set);
-        var elems = $m_sr_ScalaRunTime$().wrapRefArray__AO__sci_ArraySeq(new ($d_T.getArrayOf().constr)([]));
-        var from = this$4.from__sc_IterableOnce__sci_Set(elems);
-        var this$5 = $n($m_s_Predef$().s_Predef$__f_Set);
-        var elems$1 = $m_sr_ScalaRunTime$().wrapRefArray__AO__sci_ArraySeq(new ($d_T.getArrayOf().constr)([]));
-        var to = this$5.from__sc_IterableOnce__sci_Set(elems$1);
-        return new $c_Lateams_syntax_Program$GAct$IO(x30, from, to)
+      var x59 = $as_T2($n(x$1$1)._1__O());
+      var x60 = $as_T($n(x$1$1)._2__O());
+      if ((x59 !== null)) {
+        var x61 = $as_T2($n(x59)._1__O());
+        var x62 = $as_T2($n(x59)._2__O());
+        if ((x61 !== null)) {
+          var x65 = $as_sci_Set($n(x61)._1__O());
+          var x66 = $uZ($n(x61)._2__O());
+          if (((x66 === true) && (x62 !== null))) {
+            var to = $as_sci_Set($n(x62)._1__O());
+            if (($uZ($n(x62)._2__O()) === true)) {
+              return new $c_Lateams_syntax_Program$GAct$IO(x60, x65, to)
+            }
+          };
+          if (((x66 === false) && (x62 !== null))) {
+            var to$2 = $as_sci_Set($n(x62)._1__O());
+            if (($uZ($n(x62)._2__O()) === true)) {
+              if (($n(to$2).size__I() === 1)) {
+                var to$1 = $as_T($n(to$2).head__O());
+                return new $c_Lateams_syntax_Program$GAct$In(x60, x65, to$1)
+              }
+            }
+          };
+          if (((x66 === true) && (x62 !== null))) {
+            var to$3 = $as_sci_Set($n(x62)._1__O());
+            if (($uZ($n(x62)._2__O()) === false)) {
+              if (($n(x65).size__I() === 1)) {
+                var from = $as_T($n(x65).head__O());
+                return new $c_Lateams_syntax_Program$GAct$Out(x60, from, to$3)
+              }
+            }
+          };
+          if ((x62 !== null)) {
+            var to$4 = $as_sci_Set($n(x62)._1__O());
+            var knownt = $uZ($n(x62)._2__O());
+            var $$x2 = $m_s_sys_package$();
+            var this$11 = $n(x65);
+            var $$x1 = $p_Lateams_syntax_Parser$__mkp$1__T__Z__T($thiz, $f_sc_IterableOnceOps__mkString__T__T__T__T(this$11, "", ", ", ""), x66);
+            var this$12 = $n(to$4);
+            $n($$x2).error__T__E((((((("Unexpected pattern for a global action \"" + $$x1) + "-") + $p_Lateams_syntax_Parser$__mkp$1__T__Z__T($thiz, $f_sc_IterableOnceOps__mkString__T__T__T__T(this$12, "", ", ", ""), knownt)) + ":") + x60) + "\""))
+          }
+        }
       }
     };
     throw new $c_s_MatchError(x$1$1)
   }));
-  return $m_Lcats_parse_Parser$().map__Lcats_parse_Parser__F1__Lcats_parse_Parser(this$7, fn)
+  return $m_Lcats_parse_Parser$().map__Lcats_parse_Parser__F1__Lcats_parse_Parser(this$13, fn)
 }
-function $p_Lateams_syntax_Parser$__ginOut__Lcats_parse_Parser($thiz) {
-  var this$7 = $n($n($n($m_Lcats_parse_Parser$().char__C__Lcats_parse_Parser(63)).$times$greater__Lcats_parse_Parser0__Lcats_parse_Parser($thiz.Lateams_syntax_Parser$__f_sps)).$times$greater__Lcats_parse_Parser0__Lcats_parse_Parser($p_Lateams_syntax_Parser$__fromTo__Lcats_parse_Parser($thiz)));
-  var fn = new $c_sjsr_AnonFunction1(((lst) => {
-    var lst$1 = $as_T2(lst);
-    return new $c_sjsr_AnonFunction1(((a) => {
-      var a$1 = $as_T(a);
-      if (($n($as_sc_IterableOnceOps($n(lst$1)._2__O())).size__I() > 1)) {
-        var $$x2 = $m_s_sys_package$();
-        var this$1 = $n($as_sc_IterableOnceOps($n(lst$1)._1__O()));
-        var $$x1 = $f_sc_IterableOnceOps__mkString__T__T__T__T(this$1, "", ",", "");
-        var this$2 = $n($as_sc_IterableOnceOps($n(lst$1)._2__O()));
-        $n($$x2).error__T__E((((((("Input can only have one target in \"" + a$1) + "?") + $$x1) + "-") + $f_sc_IterableOnceOps__mkString__T__T__T__T(this$2, "", ",", "")) + "\""))
-      };
-      if (($n($as_sc_IterableOnceOps($n(lst$1)._2__O())).isEmpty__Z() && ($n($as_sc_IterableOnceOps($n(lst$1)._1__O())).size__I() !== 1))) {
-        var $$x3 = $m_s_sys_package$();
-        var this$3 = $n($as_sc_IterableOnceOps($n(lst$1)._1__O()));
-        $n($$x3).error__T__E((((("Input can only have one target in \"" + a$1) + "?") + $f_sc_IterableOnceOps__mkString__T__T__T__T(this$3, "", ",", "")) + "\""))
-      };
-      if ($n($as_sc_IterableOnceOps($n(lst$1)._2__O())).isEmpty__Z()) {
-        var this$4 = $n($m_s_Predef$().s_Predef$__f_Set);
-        var elems = $m_sr_ScalaRunTime$().wrapRefArray__AO__sci_ArraySeq(new ($d_T.getArrayOf().constr)([]));
-        var from = this$4.from__sc_IterableOnce__sci_Set(elems);
-        var to = $as_T($n($as_sc_IterableOps($n(lst$1)._1__O())).head__O());
-        return new $c_Lateams_syntax_Program$GAct$In(a$1, from, to)
-      } else {
-        var from$1 = $as_sci_Set($n(lst$1)._1__O());
-        var to$1 = $as_T($n($as_sc_IterableOps($n(lst$1)._2__O())).head__O());
-        return new $c_Lateams_syntax_Program$GAct$In(a$1, from$1, to$1)
-      }
-    }))
-  }));
-  var this$12 = $n($m_Lcats_parse_Parser$().map__Lcats_parse_Parser__F1__Lcats_parse_Parser(this$7, fn));
-  var this$11 = $n($n($n($m_Lcats_parse_Parser$().char__C__Lcats_parse_Parser(33)).$times$greater__Lcats_parse_Parser0__Lcats_parse_Parser($thiz.Lateams_syntax_Parser$__f_sps)).$times$greater__Lcats_parse_Parser0__Lcats_parse_Parser($p_Lateams_syntax_Parser$__fromTo__Lcats_parse_Parser($thiz)));
-  var fn$1 = new $c_sjsr_AnonFunction1(((lst$2) => {
-    var lst$3 = $as_T2(lst$2);
-    return new $c_sjsr_AnonFunction1(((a$2) => {
-      var a$3 = $as_T(a$2);
-      if (($n($as_sc_IterableOnceOps($n(lst$3)._1__O())).size__I() > 1)) {
-        var $$x5 = $m_s_sys_package$();
-        var this$8 = $n($as_sc_IterableOnceOps($n(lst$3)._1__O()));
-        var $$x4 = $f_sc_IterableOnceOps__mkString__T__T__T__T(this$8, "", ",", "");
-        var this$9 = $n($as_sc_IterableOnceOps($n(lst$3)._2__O()));
-        $n($$x5).error__T__E((((((("Output can only have one target in \"" + a$3) + "?") + $$x4) + "-") + $f_sc_IterableOnceOps__mkString__T__T__T__T(this$9, "", ",", "")) + "\""))
-      } else {
-        var from$2 = $as_T($n($as_sc_IterableOps($n(lst$3)._1__O())).head__O());
-        var to$2 = $as_sci_Set($n(lst$3)._2__O());
-        return new $c_Lateams_syntax_Program$GAct$Out(a$3, from$2, to$2)
-      }
-    }))
-  }));
-  var that = $m_Lcats_parse_Parser$().map__Lcats_parse_Parser__F1__Lcats_parse_Parser(this$11, fn$1);
-  var this$24 = $n(this$12.orElse__Lcats_parse_Parser__Lcats_parse_Parser(that));
-  var $$x6 = $n($m_Lcats_parse_Parser$().char__C__Lcats_parse_Parser(44)).$times$greater__Lcats_parse_Parser0__Lcats_parse_Parser($thiz.Lateams_syntax_Parser$__f_sps);
-  var this$13 = $n($p_Lateams_syntax_Parser$__anyName__Lcats_parse_Parser($thiz));
+function $p_Lateams_syntax_Parser$__agLst__Lcats_parse_Parser($thiz) {
+  var $$x1 = $n($m_Lcats_parse_Parser$().char__C__Lcats_parse_Parser(91)).$times$greater__Lcats_parse_Parser0__Lcats_parse_Parser($thiz.Lateams_syntax_Parser$__f_sps);
+  var this$1 = $n($m_Lcats_parse_Parser$().char__C__Lcats_parse_Parser(95));
+  var b = $m_sci_Nil$();
+  var this$7 = $n($m_Lcats_parse_Parser$().as__Lcats_parse_Parser__O__Lcats_parse_Parser(this$1, b));
+  var this$2 = $n($p_Lateams_syntax_Parser$__anyName__Lcats_parse_Parser($thiz));
   var sep = $m_Lcats_parse_Parser$().char__C__Lcats_parse_Parser(44);
-  var this$14 = $m_Lcats_parse_Parser$();
-  var this$15 = $n(this$14.repSep__Lcats_parse_Parser__I__Lcats_parse_Parser0__Lcats_parse_Parser(this$13, 1, sep));
-  var that$1 = $n($n($n($thiz.Lateams_syntax_Parser$__f_sps).$times$greater__Lcats_parse_Parser0__Lcats_parse_Parser0($m_Lcats_parse_Parser$().string__T__Lcats_parse_Parser("->"))).$times$greater__Lcats_parse_Parser0__Lcats_parse_Parser0($thiz.Lateams_syntax_Parser$__f_sps)).$times$greater__Lcats_parse_Parser0__Lcats_parse_Parser0($p_Lateams_syntax_Parser$__intercCont__Lcats_parse_Parser($thiz));
-  $m_Lcats_parse_Parser$();
-  var this$23 = $n($n($$x6).$times$greater__Lcats_parse_Parser0__Lcats_parse_Parser(new $c_Lcats_parse_Parser$Impl$Prod(this$15, that$1)));
-  var fn$2 = new $c_sjsr_AnonFunction1(((rest) => {
-    var rest$1 = $as_T2(rest);
-    return new $c_sjsr_AnonFunction1(((fr) => {
-      var fr$1 = $as_T(fr);
-      var a$4 = $as_T($n($as_T2($n(rest$1)._2__O()))._2__O());
-      var this$18 = $n($as_Lcats_data_NonEmptyList($n(rest$1)._1__O()));
-      var this$19 = $n(this$18.Lcats_data_NonEmptyList__f_tail);
-      var elem = this$18.Lcats_data_NonEmptyList__f_head;
-      var this$20 = new $c_sci_$colon$colon(elem, this$19);
-      var this$21 = $n($m_sci_Set$().from__sc_IterableOnce__sci_Set(this$20));
-      var from$3 = $as_sci_Set(this$21.incl__O__sci_SetOps(fr$1));
-      var to$3 = $as_sci_Set($n($as_T2($n(rest$1)._2__O()))._1__O());
-      return new $c_Lateams_syntax_Program$GAct$IO(a$4, from$3, to$3)
-    }))
+  var this$3 = $m_Lcats_parse_Parser$();
+  var this$6 = $n(this$3.repSep__Lcats_parse_Parser__I__Lcats_parse_Parser0__Lcats_parse_Parser(this$2, 1, sep));
+  var fn = new $c_sjsr_AnonFunction1(((_$8) => {
+    var _$8$1 = $as_Lcats_data_NonEmptyList(_$8);
+    var this$4 = $n(_$8$1);
+    var this$5 = $n(this$4.Lcats_data_NonEmptyList__f_tail);
+    var elem = this$4.Lcats_data_NonEmptyList__f_head;
+    return new $c_sci_$colon$colon(elem, this$5)
   }));
-  var that$2 = $m_Lcats_parse_Parser$().map__Lcats_parse_Parser__F1__Lcats_parse_Parser(this$23, fn$2);
-  var this$28 = $n(this$24.orElse__Lcats_parse_Parser__Lcats_parse_Parser(that$2));
-  var this$27 = $n($n($n($m_Lcats_parse_Parser$().string__T__Lcats_parse_Parser("->")).$times$greater__Lcats_parse_Parser0__Lcats_parse_Parser($thiz.Lateams_syntax_Parser$__f_sps)).$times$greater__Lcats_parse_Parser0__Lcats_parse_Parser($p_Lateams_syntax_Parser$__intercCont__Lcats_parse_Parser($thiz)));
-  var fn$3 = new $c_sjsr_AnonFunction1(((intrc) => {
-    var intrc$1 = $as_T2(intrc);
-    return new $c_sjsr_AnonFunction1(((fr$2) => {
-      var fr$3 = $as_T(fr$2);
-      var a$5 = $as_T($n(intrc$1)._2__O());
-      var this$25 = $n($m_s_Predef$().s_Predef$__f_Set);
-      var elems$1 = $m_sr_ScalaRunTime$().wrapRefArray__AO__sci_ArraySeq(new ($d_T.getArrayOf().constr)([fr$3]));
-      var from$4 = this$25.from__sc_IterableOnce__sci_Set(elems$1);
-      var to$4 = $as_sci_Set($n(intrc$1)._1__O());
-      return new $c_Lateams_syntax_Program$GAct$IO(a$5, from$4, to$4)
-    }))
-  }));
-  var that$3 = $m_Lcats_parse_Parser$().map__Lcats_parse_Parser__F1__Lcats_parse_Parser(this$27, fn$3);
-  return this$28.orElse__Lcats_parse_Parser__Lcats_parse_Parser(that$3)
-}
-function $p_Lateams_syntax_Parser$__fromTo__Lcats_parse_Parser($thiz) {
-  var this$1 = $n($p_Lateams_syntax_Parser$__anyName__Lcats_parse_Parser($thiz));
-  var sep = $m_Lcats_parse_Parser$().char__C__Lcats_parse_Parser(44);
-  var this$2 = $m_Lcats_parse_Parser$();
-  var this$5 = $n(this$2.repSep__Lcats_parse_Parser__I__Lcats_parse_Parser0__Lcats_parse_Parser(this$1, 1, sep));
-  var $$x1 = $m_Lcats_parse_Parser$().char__C__Lcats_parse_Parser(45);
-  var this$3 = $n($p_Lateams_syntax_Parser$__anyName__Lcats_parse_Parser($thiz));
-  var sep$1 = $m_Lcats_parse_Parser$().char__C__Lcats_parse_Parser(44);
-  var this$4 = $m_Lcats_parse_Parser$();
-  var that = $n($n($$x1).$times$greater__Lcats_parse_Parser0__Lcats_parse_Parser(this$4.repSep__Lcats_parse_Parser__I__Lcats_parse_Parser0__Lcats_parse_Parser(this$3, 1, sep$1))).$qmark__Lcats_parse_Parser0();
-  $m_Lcats_parse_Parser$();
-  var this$19 = new $c_Lcats_parse_Parser$Impl$Prod(this$5, that);
-  var fn = new $c_sjsr_AnonFunction1(((x$1) => {
-    var x$1$1 = $as_T2(x$1);
-    var x = $as_Lcats_data_NonEmptyList($n(x$1$1)._1__O());
-    var y = $as_s_Option($n(x$1$1)._2__O());
-    var this$8 = $n(x);
-    var this$9 = $n(this$8.Lcats_data_NonEmptyList__f_tail);
-    var elem = this$8.Lcats_data_NonEmptyList__f_head;
-    var this$10 = new $c_sci_$colon$colon(elem, this$9);
-    var _1 = $m_sci_Set$().from__sc_IterableOnce__sci_Set(this$10);
-    var this$13 = $n($n(y).toList__sci_List());
-    var f = ((_$8) => {
-      var _$8$1 = $as_Lcats_data_NonEmptyList(_$8);
-      var this$11 = $n(_$8$1);
-      var this$12 = $n(this$11.Lcats_data_NonEmptyList__f_tail);
-      var elem$1 = this$11.Lcats_data_NonEmptyList__f_head;
-      return new $c_sci_$colon$colon(elem$1, this$12)
-    });
-    if ((this$13 === $m_sci_Nil$())) {
-      var $$x2 = $m_sci_Nil$()
-    } else {
-      var arg1 = this$13.head__O();
-      var h = new $c_sci_$colon$colon(f(arg1), $m_sci_Nil$());
-      var t = h;
-      var rest = $as_sci_List(this$13.tail__O());
-      while ((rest !== $m_sci_Nil$())) {
-        var arg1$1 = $n(rest).head__O();
-        var nx = new $c_sci_$colon$colon(f(arg1$1), $m_sci_Nil$());
-        $n(t).sci_$colon$colon__f_next = nx;
-        t = nx;
-        rest = $as_sci_List($n(rest).tail__O())
-      };
-      var $$x2 = h
-    };
-    var this$16 = $n($$x2);
-    var this$15 = $m_s_$less$colon$less$();
-    var toIterableOnce = this$15.s_$less$colon$less$__f_singleton;
-    var this$17 = $n($as_sc_IterableOnceOps($f_sc_StrictOptimizedIterableOps__flatten__F1__O(this$16, toIterableOnce)));
-    var _2 = $m_sci_Set$().from__sc_IterableOnce__sci_Set($as_sc_IterableOnce(this$17));
-    return new $c_T2(_1, _2)
-  }));
-  return $m_Lcats_parse_Parser$().map__Lcats_parse_Parser__F1__Lcats_parse_Parser(this$19, fn)
-}
-function $p_Lateams_syntax_Parser$__intercCont__Lcats_parse_Parser($thiz) {
-  var this$1 = $n($p_Lateams_syntax_Parser$__anyName__Lcats_parse_Parser($thiz));
-  var sep = $m_Lcats_parse_Parser$().char__C__Lcats_parse_Parser(44);
-  var this$2 = $m_Lcats_parse_Parser$();
-  var this$3 = $n(this$2.repSep__Lcats_parse_Parser__I__Lcats_parse_Parser0__Lcats_parse_Parser(this$1, 1, sep));
-  var that = $n($n($n($thiz.Lateams_syntax_Parser$__f_sps).$times$greater__Lcats_parse_Parser0__Lcats_parse_Parser0($m_Lcats_parse_Parser$().char__C__Lcats_parse_Parser(58))).$times$greater__Lcats_parse_Parser0__Lcats_parse_Parser0($thiz.Lateams_syntax_Parser$__f_sps)).$times$greater__Lcats_parse_Parser0__Lcats_parse_Parser0($p_Lateams_syntax_Parser$__anyName__Lcats_parse_Parser($thiz));
-  $m_Lcats_parse_Parser$();
-  var this$10 = new $c_Lcats_parse_Parser$Impl$Prod(this$3, that);
-  var fn = new $c_sjsr_AnonFunction1(((x$1) => {
-    var x$1$1 = $as_T2(x$1);
-    var l1 = $as_Lcats_data_NonEmptyList($n(x$1$1)._1__O());
-    var n = $as_T($n(x$1$1)._2__O());
-    var this$6 = $n(l1);
-    var this$7 = $n(this$6.Lcats_data_NonEmptyList__f_tail);
-    var elem = this$6.Lcats_data_NonEmptyList__f_head;
-    var this$8 = new $c_sci_$colon$colon(elem, this$7);
+  var that = $m_Lcats_parse_Parser$().map__Lcats_parse_Parser__F1__Lcats_parse_Parser(this$6, fn);
+  var this$10 = $n($n($n($n($$x1).$times$greater__Lcats_parse_Parser0__Lcats_parse_Parser(this$7.orElse__Lcats_parse_Parser__Lcats_parse_Parser(that))).$less$times__Lcats_parse_Parser0__Lcats_parse_Parser($thiz.Lateams_syntax_Parser$__f_sps)).$less$times__Lcats_parse_Parser0__Lcats_parse_Parser($m_Lcats_parse_Parser$().char__C__Lcats_parse_Parser(93)));
+  var fn$1 = new $c_sjsr_AnonFunction1(((lst) => {
+    var lst$1 = $as_sci_List(lst);
+    var this$8 = $n(lst$1);
     var _1 = $m_sci_Set$().from__sc_IterableOnce__sci_Set(this$8);
-    return new $c_T2(_1, n)
+    return new $c_T2(_1, false)
   }));
-  return $m_Lcats_parse_Parser$().map__Lcats_parse_Parser__F1__Lcats_parse_Parser(this$10, fn)
+  var this$18 = $n($m_Lcats_parse_Parser$().map__Lcats_parse_Parser__F1__Lcats_parse_Parser(this$10, fn$1));
+  var this$11 = $n($p_Lateams_syntax_Parser$__anyName__Lcats_parse_Parser($thiz));
+  var sep$1 = $m_Lcats_parse_Parser$().char__C__Lcats_parse_Parser(44);
+  var this$12 = $m_Lcats_parse_Parser$();
+  var this$17 = $n(this$12.repSep__Lcats_parse_Parser__I__Lcats_parse_Parser0__Lcats_parse_Parser(this$11, 1, sep$1));
+  var fn$2 = new $c_sjsr_AnonFunction1(((lst$2) => {
+    var lst$3 = $as_Lcats_data_NonEmptyList(lst$2);
+    var this$13 = $n(lst$3);
+    var this$14 = $n(this$13.Lcats_data_NonEmptyList__f_tail);
+    var elem$1 = this$13.Lcats_data_NonEmptyList__f_head;
+    var this$15 = new $c_sci_$colon$colon(elem$1, this$14);
+    var _1$1 = $m_sci_Set$().from__sc_IterableOnce__sci_Set(this$15);
+    return new $c_T2(_1$1, true)
+  }));
+  var that$1 = $m_Lcats_parse_Parser$().map__Lcats_parse_Parser__F1__Lcats_parse_Parser(this$17, fn$2);
+  var this$22 = $n(this$18.orElse__Lcats_parse_Parser__Lcats_parse_Parser(that$1));
+  var this$21 = $n($m_Lcats_parse_Parser$().char__C__Lcats_parse_Parser(95));
+  var this$19 = $n($m_s_Predef$().s_Predef$__f_Set);
+  var elems = $m_sr_ScalaRunTime$().wrapRefArray__AO__sci_ArraySeq(new ($d_T.getArrayOf().constr)([]));
+  var _1$2 = this$19.from__sc_IterableOnce__sci_Set(elems);
+  var b$1 = new $c_T2(_1$2, false);
+  var that$2 = $m_Lcats_parse_Parser$().as__Lcats_parse_Parser__O__Lcats_parse_Parser(this$21, b$1);
+  return this$22.orElse__Lcats_parse_Parser__Lcats_parse_Parser(that$2)
+}
+function $p_Lateams_syntax_Parser$__mkp$1__T__Z__T($thiz, s, kn) {
+  return (kn ? s : (("[" + s) + "]"))
 }
 /** @constructor */
 function $c_Lateams_syntax_Parser$() {
@@ -5124,65 +5037,59 @@ $c_Lateams_syntax_Show$.prototype.apply__O__T = (function(a) {
   if ((a instanceof $c_Lateams_syntax_Program$LAct$In)) {
     var x$1 = $as_Lateams_syntax_Program$LAct$In(a);
     var this$2 = $n(x$1);
-    var x137 = this$2.Lateams_syntax_Program$LAct$In__f_a;
+    var x127 = this$2.Lateams_syntax_Program$LAct$In__f_a;
     var this$3 = $n(x$1);
-    var x138 = this$3.Lateams_syntax_Program$LAct$In__f_from;
-    var this$4 = $n(x138);
-    return ((x137 + "?") + $f_sc_IterableOnceOps__mkString__T__T__T__T(this$4, "", ",", ""))
+    var x128 = this$3.Lateams_syntax_Program$LAct$In__f_from;
+    var this$4 = $n(x128);
+    return ((x127 + "?") + $f_sc_IterableOnceOps__mkString__T__T__T__T(this$4, "", ",", ""))
   };
   if ((a instanceof $c_Lateams_syntax_Program$LAct$Out)) {
     var x$1$1 = $as_Lateams_syntax_Program$LAct$Out(a);
     var this$6 = $n(x$1$1);
-    var x133 = this$6.Lateams_syntax_Program$LAct$Out__f_a;
+    var x123 = this$6.Lateams_syntax_Program$LAct$Out__f_a;
     var this$7 = $n(x$1$1);
-    var x134 = this$7.Lateams_syntax_Program$LAct$Out__f_to;
-    var this$8 = $n(x134);
-    return ((x133 + "!") + $f_sc_IterableOnceOps__mkString__T__T__T__T(this$8, "", ",", ""))
+    var x124 = this$7.Lateams_syntax_Program$LAct$Out__f_to;
+    var this$8 = $n(x124);
+    return ((x123 + "!") + $f_sc_IterableOnceOps__mkString__T__T__T__T(this$8, "", ",", ""))
   };
   if ((a instanceof $c_Lateams_syntax_Program$LAct$Internal)) {
     var x$1$2 = $as_Lateams_syntax_Program$LAct$Internal(a);
     var this$10 = $n(x$1$2);
-    var x130 = this$10.Lateams_syntax_Program$LAct$Internal__f_a;
-    if ((x130 === "tau")) {
+    var x120 = this$10.Lateams_syntax_Program$LAct$Internal__f_a;
+    if ((x120 === "tau")) {
       return "\u03c4"
     };
-    return (("[" + x130) + "]")
+    return (("[" + x120) + "]")
   };
   if ((a instanceof $c_Lateams_syntax_Program$GAct$In)) {
     var x$1$3 = $as_Lateams_syntax_Program$GAct$In(a);
     var this$12 = $n(x$1$3);
-    var x122 = this$12.Lateams_syntax_Program$GAct$In__f_a;
+    var x112 = this$12.Lateams_syntax_Program$GAct$In__f_a;
     var this$13 = $n(x$1$3);
-    var x123 = this$13.Lateams_syntax_Program$GAct$In__f_from;
+    var x113 = this$13.Lateams_syntax_Program$GAct$In__f_from;
     var this$14 = $n(x$1$3);
-    var x124 = this$14.Lateams_syntax_Program$GAct$In__f_to;
-    return (((($p_Lateams_syntax_Show$__agSet__sci_Set__T__T(this, x123, "_") + "\u2192") + x124) + "?") + x122)
+    var x114 = this$14.Lateams_syntax_Program$GAct$In__f_to;
+    return ((((("[" + $p_Lateams_syntax_Show$__agSet__sci_Set__T__T(this, x113, "_")) + "]\u2192") + x114) + ":") + x112)
   };
   if ((a instanceof $c_Lateams_syntax_Program$GAct$Out)) {
     var x$1$4 = $as_Lateams_syntax_Program$GAct$Out(a);
     var this$16 = $n(x$1$4);
-    var x117 = this$16.Lateams_syntax_Program$GAct$Out__f_a;
+    var x107 = this$16.Lateams_syntax_Program$GAct$Out__f_a;
     var this$17 = $n(x$1$4);
-    var x118 = this$17.Lateams_syntax_Program$GAct$Out__f_from;
+    var x108 = this$17.Lateams_syntax_Program$GAct$Out__f_from;
     var this$18 = $n(x$1$4);
-    var x119 = this$18.Lateams_syntax_Program$GAct$Out__f_to;
-    return ((((x118 + "\u2192") + $p_Lateams_syntax_Show$__agSet__sci_Set__T__T(this, x119, "_")) + "!") + x117)
+    var x109 = this$18.Lateams_syntax_Program$GAct$Out__f_to;
+    return ((((x108 + "\u2192[") + $p_Lateams_syntax_Show$__agSet__sci_Set__T__T(this, x109, "_")) + "]:") + x107)
   };
   if ((a instanceof $c_Lateams_syntax_Program$GAct$IO)) {
     var x$1$5 = $as_Lateams_syntax_Program$GAct$IO(a);
     var this$20 = $n(x$1$5);
-    var x112 = this$20.Lateams_syntax_Program$GAct$IO__f_a;
+    var x102 = this$20.Lateams_syntax_Program$GAct$IO__f_a;
     var this$21 = $n(x$1$5);
-    var x113 = this$21.Lateams_syntax_Program$GAct$IO__f_from;
+    var x103 = this$21.Lateams_syntax_Program$GAct$IO__f_from;
     var this$22 = $n(x$1$5);
-    var x114 = this$22.Lateams_syntax_Program$GAct$IO__f_to;
-    if (($n(x113).isEmpty__Z() && $n(x114).isEmpty__Z())) {
-      return (("[" + x112) + "]")
-    };
-    if (($n(x114).isEmpty__Z() && ($n(x113).size__I() === 1))) {
-      return (((("[" + $n(x113).head__O()) + ":") + x112) + "]")
-    };
-    return (((($p_Lateams_syntax_Show$__agSet__sci_Set__T__T(this, x113, "\u2205") + "\u2192") + $p_Lateams_syntax_Show$__agSet__sci_Set__T__T(this, x114, "\u2205")) + ":") + x112)
+    var x104 = this$22.Lateams_syntax_Program$GAct$IO__f_to;
+    return (((($p_Lateams_syntax_Show$__agSet__sci_Set__T__T(this, x103, "\u2205") + "\u2192") + $p_Lateams_syntax_Show$__agSet__sci_Set__T__T(this, x104, "\u2205")) + ":") + x102)
   };
   if ((a instanceof $c_Lateams_syntax_Program$GAct$Internal)) {
     var x$1$6 = $as_Lateams_syntax_Program$GAct$Internal(a);
@@ -5200,22 +5107,22 @@ $c_Lateams_syntax_Show$.prototype.apply__O__T = (function(a) {
 $c_Lateams_syntax_Show$.prototype.apply__Lateams_syntax_Program$LocInfo__T = (function(l) {
   var _1 = $n(l).Lateams_syntax_Program$LocInfo__f_snd;
   var _2 = $n(l).Lateams_syntax_Program$LocInfo__f_rcv;
-  var x139 = new $c_T2(_1, _2);
-  var x146 = $uZ(x139.T2__f__1);
-  var x147 = $uZ(x139.T2__f__2);
-  if (((x146 === false) && (x147 === false))) {
+  var x129 = new $c_T2(_1, _2);
+  var x136 = $uZ(x129.T2__f__1);
+  var x137 = $uZ(x129.T2__f__2);
+  if (((x136 === false) && (x137 === false))) {
     return "globally"
   };
-  if (((x146 === true) && (x147 === false))) {
+  if (((x136 === true) && (x137 === false))) {
     return "sender"
   };
-  if (((x146 === false) && (x147 === true))) {
+  if (((x136 === false) && (x137 === true))) {
     return "receiver"
   };
-  if (((x146 === true) && (x147 === true))) {
+  if (((x136 === true) && (x137 === true))) {
     return "sender&receiver"
   };
-  throw new $c_s_MatchError(x139)
+  throw new $c_s_MatchError(x129)
 });
 $c_Lateams_syntax_Show$.prototype.showBuffers__Lateams_backend_Semantics$St__T = (function(st) {
   var this$1 = $n($as_sc_IterableOnceOps($n($n($n(st).Lateams_backend_Semantics$St__f_buffers).withFilter__F1__sc_MapOps$WithFilter(new $c_sjsr_AnonFunction1(((x$1) => {
@@ -5236,21 +5143,21 @@ $c_Lateams_syntax_Show$.prototype.showBuf__Lateams_syntax_Buffer__T = (function(
   if ((b instanceof $c_Lateams_syntax_Buffer$Fifo)) {
     var x$1 = $as_Lateams_syntax_Buffer$Fifo(b);
     var this$2 = $n(x$1);
-    var x163 = this$2.Lateams_syntax_Buffer$Fifo__f_q;
-    var this$3 = $n(x163);
+    var x153 = this$2.Lateams_syntax_Buffer$Fifo__f_q;
+    var this$3 = $n(x153);
     return (("[" + $f_sc_IterableOnceOps__mkString__T__T__T__T(this$3, "", ",", "")) + "]")
   };
   if ((b instanceof $c_Lateams_syntax_Buffer$Unsorted)) {
     var x$1$1 = $as_Lateams_syntax_Buffer$Unsorted(b);
     var this$5 = $n(x$1$1);
-    var x160 = this$5.Lateams_syntax_Buffer$Unsorted__f_m;
-    return (("{" + x160) + "}")
+    var x150 = this$5.Lateams_syntax_Buffer$Unsorted__f_m;
+    return (("{" + x150) + "}")
   };
   if ((b instanceof $c_Lateams_syntax_Buffer$PrioQueue)) {
     var x$1$2 = $as_Lateams_syntax_Buffer$PrioQueue(b);
     var this$7 = $n(x$1$2);
-    var x157 = this$7.Lateams_syntax_Buffer$PrioQueue__f_q;
-    var this$8 = $n(x157);
+    var x147 = this$7.Lateams_syntax_Buffer$PrioQueue__f_q;
+    var this$8 = $n(x147);
     return (("[" + $f_sc_IterableOnceOps__mkString__T__T__T__T(this$8, "", ",", "")) + "]")
   };
   throw new $c_s_MatchError(b)
@@ -5258,39 +5165,39 @@ $c_Lateams_syntax_Show$.prototype.showBuf__Lateams_syntax_Buffer__T = (function(
 $c_Lateams_syntax_Show$.prototype.apply__Lateams_backend_Semantics$Loc__T = (function(l) {
   var _1 = $n(l).Lateams_backend_Semantics$Loc__f_snd;
   var _2 = $n(l).Lateams_backend_Semantics$Loc__f_rcv;
-  var x164 = new $c_T2(_1, _2);
-  var x179 = $as_s_Option(x164.T2__f__1);
-  var x180 = $as_s_Option(x164.T2__f__2);
+  var x154 = new $c_T2(_1, _2);
+  var x169 = $as_s_Option(x154.T2__f__1);
+  var x170 = $as_s_Option(x154.T2__f__2);
   var x = $m_s_None$();
-  if ((x === x179)) {
+  if ((x === x169)) {
     var x$3 = $m_s_None$();
-    var $$x1 = (x$3 === x180)
+    var $$x1 = (x$3 === x170)
   } else {
     var $$x1 = false
   };
   if ($$x1) {
     return "globally"
   };
-  if ((x179 instanceof $c_s_Some)) {
-    var x$5 = $as_T($n($as_s_Some(x179)).s_Some__f_value);
+  if ((x169 instanceof $c_s_Some)) {
+    var x$5 = $as_T($n($as_s_Some(x169)).s_Some__f_value);
     var x$6 = $m_s_None$();
-    if ((x$6 === x180)) {
+    if ((x$6 === x170)) {
       return (x$5 + "->_")
     }
   };
   var x$8 = $m_s_None$();
-  if (((x$8 === x179) && (x180 instanceof $c_s_Some))) {
-    var x$10 = $as_T($n($as_s_Some(x180)).s_Some__f_value);
+  if (((x$8 === x169) && (x170 instanceof $c_s_Some))) {
+    var x$10 = $as_T($n($as_s_Some(x170)).s_Some__f_value);
     return ("_->" + x$10)
   };
-  if ((x179 instanceof $c_s_Some)) {
-    var x$11 = $as_T($n($as_s_Some(x179)).s_Some__f_value);
-    if ((x180 instanceof $c_s_Some)) {
-      var y = $as_T($n($as_s_Some(x180)).s_Some__f_value);
+  if ((x169 instanceof $c_s_Some)) {
+    var x$11 = $as_T($n($as_s_Some(x169)).s_Some__f_value);
+    if ((x170 instanceof $c_s_Some)) {
+      var y = $as_T($n($as_s_Some(x170)).s_Some__f_value);
       return ((x$11 + "->") + y)
     }
   };
-  throw new $c_s_MatchError(x164)
+  throw new $c_s_MatchError(x154)
 });
 var $d_Lateams_syntax_Show$ = new $TypeData().initClass({
   Lateams_syntax_Show$: 0
@@ -15143,6 +15050,111 @@ var $d_sc_ArrayOps$WithFilter = new $TypeData().initClass({
 });
 $c_sc_ArrayOps$WithFilter.prototype.$classData = $d_sc_ArrayOps$WithFilter;
 /** @constructor */
+function $c_sc_BitSetOps$() {
+  /*<skip>*/
+}
+$c_sc_BitSetOps$.prototype = new $h_O();
+$c_sc_BitSetOps$.prototype.constructor = $c_sc_BitSetOps$;
+/** @constructor */
+function $h_sc_BitSetOps$() {
+  /*<skip>*/
+}
+$h_sc_BitSetOps$.prototype = $c_sc_BitSetOps$.prototype;
+$c_sc_BitSetOps$.prototype.computeWordForFilter__F1__Z__J__I__J = (function(pred, isFlipped, oldWord, wordIndex) {
+  if (((oldWord.RTLong__f_lo === 0) && (oldWord.RTLong__f_hi === 0))) {
+    return $L0
+  } else {
+    var lo = oldWord.RTLong__f_lo;
+    var hi = oldWord.RTLong__f_hi;
+    var w__lo = lo;
+    var w__hi = hi;
+    var l__lo = w__lo;
+    var l__hi = w__hi;
+    var lo$1 = l__lo;
+    if ((lo$1 !== 0)) {
+      if ((lo$1 === 0)) {
+        var trailingZeroes = 32
+      } else {
+        var i = (lo$1 & ((-lo$1) | 0));
+        var trailingZeroes = ((31 - $uI(Math.clz32(i))) | 0)
+      }
+    } else {
+      var hi$1 = l__hi;
+      if ((hi$1 === 0)) {
+        var $$x1 = 32
+      } else {
+        var i$1 = (hi$1 & ((-hi$1) | 0));
+        var $$x1 = ((31 - $uI(Math.clz32(i$1))) | 0)
+      };
+      var trailingZeroes = ((32 + $$x1) | 0)
+    };
+    var lo$2 = (((32 & trailingZeroes) === 0) ? (1 << trailingZeroes) : 0);
+    var hi$2 = (((32 & trailingZeroes) === 0) ? 0 : (1 << trailingZeroes));
+    var jmask__lo = lo$2;
+    var jmask__hi = hi$2;
+    var j = (((wordIndex << 6) + trailingZeroes) | 0);
+    var l$1__lo = w__lo;
+    var l$1__hi = w__hi;
+    var hi$3 = l$1__hi;
+    if ((hi$3 !== 0)) {
+      var $$x2 = $uI(Math.clz32(hi$3))
+    } else {
+      var i$2 = l$1__lo;
+      var $$x2 = ((32 + $uI(Math.clz32(i$2))) | 0)
+    };
+    var maxJ = (((((1 + wordIndex) | 0) << 6) - $$x2) | 0);
+    while ((j !== maxJ)) {
+      var this$7__lo = w__lo;
+      var this$7__hi = w__hi;
+      var b__lo = jmask__lo;
+      var b__hi = jmask__hi;
+      var lo$3 = (this$7__lo & b__lo);
+      var hi$4 = (this$7__hi & b__hi);
+      if ((!((lo$3 === 0) && (hi$4 === 0)))) {
+        if (($n(pred).apply$mcZI$sp__I__Z(j) === isFlipped)) {
+          var this$8__lo = w__lo;
+          var this$8__hi = w__hi;
+          var b$1__lo = jmask__lo;
+          var b$1__hi = jmask__hi;
+          var lo$4 = (~b$1__lo);
+          var hi$5 = (~b$1__hi);
+          var lo$5 = (this$8__lo & lo$4);
+          var hi$6 = (this$8__hi & hi$5);
+          var $$x3__lo = lo$5;
+          var $$x3__hi = hi$6;
+          w__lo = $$x3__lo;
+          w__hi = $$x3__hi
+        }
+      };
+      var this$9__lo = jmask__lo;
+      var this$9__hi = jmask__hi;
+      var lo$6 = this$9__lo;
+      var lo$7 = (lo$6 << 1);
+      var hi$7 = (((lo$6 >>> 31) | 0) | (this$9__hi << 1));
+      var $$x4__lo = lo$7;
+      var $$x4__hi = hi$7;
+      jmask__lo = $$x4__lo;
+      jmask__hi = $$x4__hi;
+      j = ((1 + j) | 0)
+    };
+    return new $c_RTLong(w__lo, w__hi)
+  }
+});
+var $d_sc_BitSetOps$ = new $TypeData().initClass({
+  sc_BitSetOps$: 0
+}, false, "scala.collection.BitSetOps$", {
+  sc_BitSetOps$: 1,
+  O: 1
+});
+$c_sc_BitSetOps$.prototype.$classData = $d_sc_BitSetOps$;
+var $n_sc_BitSetOps$;
+function $m_sc_BitSetOps$() {
+  if ((!$n_sc_BitSetOps$)) {
+    $n_sc_BitSetOps$ = new $c_sc_BitSetOps$()
+  };
+  return $n_sc_BitSetOps$
+}
+/** @constructor */
 function $c_sc_Hashing$() {
   /*<skip>*/
 }
@@ -15266,19 +15278,6 @@ function $f_sc_IterableOnceOps__isEmpty__Z($thiz) {
     default: {
       return false
     }
-  }
-}
-function $f_sc_IterableOnceOps__size__I($thiz) {
-  if (($n($as_sc_IterableOnce($thiz)).knownSize__I() >= 0)) {
-    return $n($as_sc_IterableOnce($thiz)).knownSize__I()
-  } else {
-    var it = $n($as_sc_IterableOnce($thiz)).iterator__sc_Iterator();
-    var len = 0;
-    while ($n(it).hasNext__Z()) {
-      len = ((1 + len) | 0);
-      $n(it).next__O()
-    };
-    return len
   }
 }
 function $f_sc_IterableOnceOps__copyToArray__O__I__I__I($thiz, xs, start, len) {
@@ -16649,6 +16648,33 @@ function $p_sci_RedBlackTree$___union__sci_RedBlackTree$Tree__sci_RedBlackTree$T
     return $thiz.scala$collection$immutable$RedBlackTree$$join__sci_RedBlackTree$Tree__O__O__sci_RedBlackTree$Tree__sci_RedBlackTree$Tree(tl, k1, this$4.sci_RedBlackTree$Tree__f_scala$collection$immutable$RedBlackTree$Tree$$_value, tr)
   }
 }
+function $p_sci_RedBlackTree$___intersect__sci_RedBlackTree$Tree__sci_RedBlackTree$Tree__s_math_Ordering__sci_RedBlackTree$Tree($thiz, t1, t2, ordering) {
+  if (((t1 === null) || (t2 === null))) {
+    return null
+  } else if ((t1 === t2)) {
+    return t1
+  } else {
+    var this$1 = $n(t2);
+    var x1 = $p_sci_RedBlackTree$__split__sci_RedBlackTree$Tree__O__s_math_Ordering__T4($thiz, t1, this$1.sci_RedBlackTree$Tree__f_scala$collection$immutable$RedBlackTree$Tree$$_key, ordering);
+    if ((x1 === null)) {
+      throw new $c_s_MatchError(x1)
+    };
+    var l1 = $as_sci_RedBlackTree$Tree($n(x1).T4__f__1);
+    var b = $as_sci_RedBlackTree$Tree($n(x1).T4__f__2);
+    var r1 = $as_sci_RedBlackTree$Tree($n(x1).T4__f__3);
+    var k1 = $n(x1).T4__f__4;
+    var this$2 = $n(t2);
+    var tl = $p_sci_RedBlackTree$___intersect__sci_RedBlackTree$Tree__sci_RedBlackTree$Tree__s_math_Ordering__sci_RedBlackTree$Tree($thiz, l1, this$2.sci_RedBlackTree$Tree__f_scala$collection$immutable$RedBlackTree$Tree$$_left, ordering);
+    var this$3 = $n(t2);
+    var tr = $p_sci_RedBlackTree$___intersect__sci_RedBlackTree$Tree__sci_RedBlackTree$Tree__s_math_Ordering__sci_RedBlackTree$Tree($thiz, r1, this$3.sci_RedBlackTree$Tree__f_scala$collection$immutable$RedBlackTree$Tree$$_right, ordering);
+    if ((b !== null)) {
+      var this$4 = $n(t2);
+      return $thiz.scala$collection$immutable$RedBlackTree$$join__sci_RedBlackTree$Tree__O__O__sci_RedBlackTree$Tree__sci_RedBlackTree$Tree(tl, k1, this$4.sci_RedBlackTree$Tree__f_scala$collection$immutable$RedBlackTree$Tree$$_value, tr)
+    } else {
+      return $thiz.scala$collection$immutable$RedBlackTree$$join2__sci_RedBlackTree$Tree__sci_RedBlackTree$Tree__sci_RedBlackTree$Tree(tl, tr)
+    }
+  }
+}
 function $p_sci_RedBlackTree$___difference__sci_RedBlackTree$Tree__sci_RedBlackTree$Tree__s_math_Ordering__sci_RedBlackTree$Tree($thiz, t1, t2, ordering) {
   if (((t1 === null) || (t2 === null))) {
     return t1
@@ -16971,6 +16997,9 @@ $c_sci_RedBlackTree$.prototype.partitionEntries__sci_RedBlackTree$Tree__F2__T2 =
 });
 $c_sci_RedBlackTree$.prototype.union__sci_RedBlackTree$Tree__sci_RedBlackTree$Tree__s_math_Ordering__sci_RedBlackTree$Tree = (function(t1, t2, ordering) {
   return $p_sci_RedBlackTree$__blacken__sci_RedBlackTree$Tree__sci_RedBlackTree$Tree(this, $p_sci_RedBlackTree$___union__sci_RedBlackTree$Tree__sci_RedBlackTree$Tree__s_math_Ordering__sci_RedBlackTree$Tree(this, t1, t2, ordering))
+});
+$c_sci_RedBlackTree$.prototype.intersect__sci_RedBlackTree$Tree__sci_RedBlackTree$Tree__s_math_Ordering__sci_RedBlackTree$Tree = (function(t1, t2, ordering) {
+  return $p_sci_RedBlackTree$__blacken__sci_RedBlackTree$Tree__sci_RedBlackTree$Tree(this, $p_sci_RedBlackTree$___intersect__sci_RedBlackTree$Tree__sci_RedBlackTree$Tree__s_math_Ordering__sci_RedBlackTree$Tree(this, t1, t2, ordering))
 });
 $c_sci_RedBlackTree$.prototype.difference__sci_RedBlackTree$Tree__sci_RedBlackTree$Tree__s_math_Ordering__sci_RedBlackTree$Tree = (function(t1, t2, ordering) {
   return $p_sci_RedBlackTree$__blacken__sci_RedBlackTree$Tree__sci_RedBlackTree$Tree(this, $p_sci_RedBlackTree$___difference__sci_RedBlackTree$Tree__sci_RedBlackTree$Tree__s_math_Ordering__sci_RedBlackTree$Tree(this, t1, t2, ordering))
@@ -20362,7 +20391,7 @@ $c_Lateams_backend_HistSemantics$.prototype.arrows__Lateams_backend_HistSemantic
             var this$34 = $n($m_sci_Nil$().prependedAll__sc_IterableOnce__sci_List(this$32));
             var f$4 = ((f$2) => {
               var f$3 = $as_T(f$2);
-              return ((("    a" + $f_T__hashCode__I($n(f$3))) + " ->> buffer: ") + x37)
+              return ((((("    a" + $f_T__hashCode__I($n(f$3))) + " ->> a") + $f_T__hashCode__I($n(f$3))) + ": ") + x37)
             });
             if ((this$34 === $m_sci_Nil$())) {
               var ls = $m_sci_Nil$();
@@ -20388,7 +20417,7 @@ $c_Lateams_backend_HistSemantics$.prototype.arrows__Lateams_backend_HistSemantic
             var this$37 = $n($m_sci_Nil$().prependedAll__sc_IterableOnce__sci_List(this$35));
             var f$5 = ((t$3) => {
               var t$4 = $as_T(t$3);
-              return ((("    buffer ->> a" + $f_T__hashCode__I($n(t$4))) + ": ") + x37)
+              return ((((("    a" + $f_T__hashCode__I($n(t$4))) + " <<->> a") + $f_T__hashCode__I($n(t$4))) + ": ") + x37)
             });
             if ((this$37 === $m_sci_Nil$())) {
               var ls = $m_sci_Nil$();
@@ -20660,8 +20689,8 @@ function $p_Lateams_backend_Semantics$__updateOptSt__Lateams_syntax_Program$GAct
     return $m_s_None$()
   } else {
     var arg1 = this$1.get__O();
-    var _$16 = $as_Lateams_syntax_Buffer(arg1);
-    return new $c_s_Some($p_Lateams_backend_Semantics$__updateSt__Lateams_syntax_Program$GAct__Lateams_backend_Semantics$Loc__Lateams_syntax_Buffer__T__Lateams_syntax_Program$Proc__Lateams_backend_Semantics$St__T2($m_Lateams_backend_Semantics$(), a, loc, _$16, n, p, st))
+    var _$18 = $as_Lateams_syntax_Buffer(arg1);
+    return new $c_s_Some($p_Lateams_backend_Semantics$__updateSt__Lateams_syntax_Program$GAct__Lateams_backend_Semantics$Loc__Lateams_syntax_Buffer__T__Lateams_syntax_Program$Proc__Lateams_backend_Semantics$St__T2($m_Lateams_backend_Semantics$(), a, loc, _$18, n, p, st))
   }
 }
 function $p_Lateams_backend_Semantics$__updateSt__Lateams_syntax_Program$GAct__sci_Set__T__Lateams_syntax_Program$Proc__Lateams_backend_Semantics$St__T2($thiz, a, buffers, n, p, st) {
@@ -20676,12 +20705,12 @@ function $p_Lateams_backend_Semantics$__updateSt__Lateams_syntax_Program$GAct__s
   $n($n(st).Lateams_backend_Semantics$St__f_sys);
   var sys = new $c_Lateams_syntax_Program$ASystem(msgs$5, defs$5, prots$5, main$5);
   var this$8 = $n($as_sci_MapOps($n($n(st).Lateams_backend_Semantics$St__f_buffers).$plus$plus__sc_IterableOnce__sc_IterableOps(buffers)));
-  var keys = $as_sc_IterableOnce($n($as_sc_IterableOps($n(buffers).filter__F1__O(new $c_sjsr_AnonFunction1(((_$17) => {
-    var _$17$1 = $as_T2(_$17);
-    return $n($as_Lateams_syntax_Buffer($n(_$17$1)._2__O())).isEmpty__Z()
-  }))))).map__F1__O(new $c_sjsr_AnonFunction1(((_$18) => {
-    var _$18$1 = $as_T2(_$18);
-    return $as_Lateams_backend_Semantics$Loc($n(_$18$1)._1__O())
+  var keys = $as_sc_IterableOnce($n($as_sc_IterableOps($n(buffers).filter__F1__O(new $c_sjsr_AnonFunction1(((_$19) => {
+    var _$19$1 = $as_T2(_$19);
+    return $n($as_Lateams_syntax_Buffer($n(_$19$1)._2__O())).isEmpty__Z()
+  }))))).map__F1__O(new $c_sjsr_AnonFunction1(((_$20) => {
+    var _$20$1 = $as_T2(_$20);
+    return $as_Lateams_backend_Semantics$Loc($n(_$20$1)._1__O())
   }))));
   var buffers$1 = $as_sci_Map(this$8.removedAll__sc_IterableOnce__sci_MapOps(keys));
   var y = new $c_Lateams_backend_Semantics$St(sys, buffers$1);
@@ -20953,20 +20982,20 @@ $c_Lateams_backend_Semantics$.prototype.nextSync__sci_Set__Lateams_backend_Seman
         var b = $m_sci_IndexedSeq$().newBuilder__scm_Builder();
         var it = new $c_sci_RangeIterator(smin, 1, smax, isEmpty);
         while (it.sci_RangeIterator__f__hasNext) {
-          var this$73 = $n(b);
+          var this$77 = $n(b);
           var arg1 = it.next__I();
           var isEmpty$1 = (rmin > rmax);
           var b$1 = $m_sci_IndexedSeq$().newBuilder__scm_Builder();
           var it$1 = new $c_sci_RangeIterator(rmin, 1, rmax, isEmpty$1);
           while (it$1.sci_RangeIterator__f__hasNext) {
-            var this$72 = $n(b$1);
+            var this$76 = $n(b$1);
             var arg1$1 = it$1.next__I();
             var this$60 = $n(snds$1);
-            var this$71 = $n($f_sc_SeqOps__combinations__I__sc_Iterator(this$60, arg1));
-            var f$3 = new $c_sjsr_AnonFunction1(((rcvs$1, arg1$1, a$4) => ((sset) => {
+            var this$75 = $n($f_sc_SeqOps__combinations__I__sc_Iterator(this$60, arg1));
+            var f$5 = new $c_sjsr_AnonFunction1(((rcvs$1, arg1$1, a$4) => ((sset) => {
               var sset$1 = $as_sci_List(sset);
               var this$61 = $n(rcvs$1);
-              var this$68 = $n($f_sc_SeqOps__combinations__I__sc_Iterator(this$61, arg1$1));
+              var this$72 = $n($f_sc_SeqOps__combinations__I__sc_Iterator(this$61, arg1$1));
               var p$3 = new $c_sjsr_AnonFunction1(((rset) => {
                 var rset$1 = $as_sci_List(rset);
                 var this$62 = $n(sset$1);
@@ -20979,7 +21008,7 @@ $c_Lateams_backend_Semantics$.prototype.nextSync__sci_Set__Lateams_backend_Seman
                     $as_Lateams_syntax_Program$Proc($n(x$1$9).T3__f__2);
                     var tos = $as_sci_Set($n(x$1$9).T3__f__3);
                     if ($n(tos).isEmpty__Z()) {
-                      var $$x9 = true
+                      var $$x10 = true
                     } else {
                       var this$63 = $n(rset$1);
                       var f = ((_$3) => {
@@ -20987,7 +21016,7 @@ $c_Lateams_backend_Semantics$.prototype.nextSync__sci_Set__Lateams_backend_Seman
                         return $as_T($n(_$3$1).T3__f__1)
                       });
                       if ((this$63 === $m_sci_Nil$())) {
-                        var $$x10 = $m_sci_Nil$()
+                        var $$x11 = $m_sci_Nil$()
                       } else {
                         var arg1$3 = this$63.head__O();
                         var h = new $c_sci_$colon$colon(f(arg1$3), $m_sci_Nil$());
@@ -21000,91 +21029,144 @@ $c_Lateams_backend_Semantics$.prototype.nextSync__sci_Set__Lateams_backend_Seman
                           t = nx;
                           rest = $as_sci_List($n(rest).tail__O())
                         };
-                        var $$x10 = h
+                        var $$x11 = h
                       };
-                      var this$64 = $n($$x10);
+                      var this$64 = $n($$x11);
                       var x$2$1 = $m_sci_Set$().from__sc_IterableOnce__sci_Set(this$64);
-                      var $$x9 = ((tos === null) ? (x$2$1 === null) : $n(tos).equals__O__Z(x$2$1))
+                      var $$x10 = ((tos === null) ? (x$2$1 === null) : $n(tos).equals__O__Z(x$2$1))
                     };
-                    if ((!$$x9)) {
-                      var $$x8 = false;
+                    if ((!$$x10)) {
+                      var $$x9 = false;
                       break _return
                     };
                     these = $as_sci_List($n(these).tail__O())
                   };
-                  var $$x8 = true
+                  var $$x9 = true
+                };
+                if ($$x9) {
+                  var this$65 = $n(rset$1);
+                  _return$1: {
+                    var these$1 = this$65;
+                    while ((!$n(these$1).isEmpty__Z())) {
+                      var arg1$5 = $n(these$1).head__O();
+                      var x$1$10 = $as_T3(arg1$5);
+                      $as_T($n(x$1$10).T3__f__1);
+                      $as_Lateams_syntax_Program$Proc($n(x$1$10).T3__f__2);
+                      var froms = $as_sci_Set($n(x$1$10).T3__f__3);
+                      if ($n(froms).isEmpty__Z()) {
+                        var $$x12 = true
+                      } else {
+                        var this$66 = $n(sset$1);
+                        var f$1 = ((_$6) => {
+                          var _$6$1 = $as_T3(_$6);
+                          return $as_T($n(_$6$1).T3__f__1)
+                        });
+                        if ((this$66 === $m_sci_Nil$())) {
+                          var $$x13 = $m_sci_Nil$()
+                        } else {
+                          var arg1$6 = this$66.head__O();
+                          var h$1 = new $c_sci_$colon$colon(f$1(arg1$6), $m_sci_Nil$());
+                          var t$1 = h$1;
+                          var rest$1 = $as_sci_List(this$66.tail__O());
+                          while ((rest$1 !== $m_sci_Nil$())) {
+                            var arg1$7 = $n(rest$1).head__O();
+                            var nx$1 = new $c_sci_$colon$colon(f$1(arg1$7), $m_sci_Nil$());
+                            $n(t$1).sci_$colon$colon__f_next = nx$1;
+                            t$1 = nx$1;
+                            rest$1 = $as_sci_List($n(rest$1).tail__O())
+                          };
+                          var $$x13 = h$1
+                        };
+                        var this$67 = $n($$x13);
+                        var x$2$2 = $m_sci_Set$().from__sc_IterableOnce__sci_Set(this$67);
+                        var $$x12 = ((froms === null) ? (x$2$2 === null) : $n(froms).equals__O__Z(x$2$2))
+                      };
+                      if ((!$$x12)) {
+                        var $$x8 = false;
+                        break _return$1
+                      };
+                      these$1 = $as_sci_List($n(these$1).tail__O())
+                    };
+                    var $$x8 = true
+                  }
+                } else {
+                  var $$x8 = false
                 };
                 if ($$x8) {
-                  var this$65 = $n(rset$1);
-                  var these$1 = this$65;
-                  while ((!$n(these$1).isEmpty__Z())) {
-                    var arg1$5 = $n(these$1).head__O();
-                    var x$1$10 = $as_T3(arg1$5);
-                    $as_T($n(x$1$10).T3__f__1);
-                    $as_Lateams_syntax_Program$Proc($n(x$1$10).T3__f__2);
-                    var froms = $as_sci_Set($n(x$1$10).T3__f__3);
-                    if ($n(froms).isEmpty__Z()) {
-                      var $$x11 = true
-                    } else {
-                      var this$66 = $n(sset$1);
-                      var f$1 = ((_$6) => {
-                        var _$6$1 = $as_T3(_$6);
-                        return $as_T($n(_$6$1).T3__f__1)
-                      });
-                      if ((this$66 === $m_sci_Nil$())) {
-                        var $$x12 = $m_sci_Nil$()
-                      } else {
-                        var arg1$6 = this$66.head__O();
-                        var h$1 = new $c_sci_$colon$colon(f$1(arg1$6), $m_sci_Nil$());
-                        var t$1 = h$1;
-                        var rest$1 = $as_sci_List(this$66.tail__O());
-                        while ((rest$1 !== $m_sci_Nil$())) {
-                          var arg1$7 = $n(rest$1).head__O();
-                          var nx$1 = new $c_sci_$colon$colon(f$1(arg1$7), $m_sci_Nil$());
-                          $n(t$1).sci_$colon$colon__f_next = nx$1;
-                          t$1 = nx$1;
-                          rest$1 = $as_sci_List($n(rest$1).tail__O())
-                        };
-                        var $$x12 = h$1
-                      };
-                      var this$67 = $n($$x12);
-                      var x$2$2 = $m_sci_Set$().from__sc_IterableOnce__sci_Set(this$67);
-                      var $$x11 = ((froms === null) ? (x$2$2 === null) : $n(froms).equals__O__Z(x$2$2))
+                  var this$68 = $n(sset$1);
+                  var f$2 = ((_$7) => {
+                    var _$7$1 = $as_T3(_$7);
+                    return $as_T($n(_$7$1).T3__f__1)
+                  });
+                  if ((this$68 === $m_sci_Nil$())) {
+                    var $$x15 = $m_sci_Nil$()
+                  } else {
+                    var arg1$8 = this$68.head__O();
+                    var h$2 = new $c_sci_$colon$colon(f$2(arg1$8), $m_sci_Nil$());
+                    var t$2 = h$2;
+                    var rest$2 = $as_sci_List(this$68.tail__O());
+                    while ((rest$2 !== $m_sci_Nil$())) {
+                      var arg1$9 = $n(rest$2).head__O();
+                      var nx$2 = new $c_sci_$colon$colon(f$2(arg1$9), $m_sci_Nil$());
+                      $n(t$2).sci_$colon$colon__f_next = nx$2;
+                      t$2 = nx$2;
+                      rest$2 = $as_sci_List($n(rest$2).tail__O())
                     };
-                    if ((!$$x11)) {
-                      return false
-                    };
-                    these$1 = $as_sci_List($n(these$1).tail__O())
+                    var $$x15 = h$2
                   };
-                  return true
+                  var this$69 = $n($$x15);
+                  var $$x16 = $m_sci_Set$().from__sc_IterableOnce__sci_Set(this$69);
+                  var this$70 = $n(rset$1);
+                  var f$3 = ((_$8) => {
+                    var _$8$1 = $as_T3(_$8);
+                    return $as_T($n(_$8$1).T3__f__1)
+                  });
+                  if ((this$70 === $m_sci_Nil$())) {
+                    var $$x14 = $m_sci_Nil$()
+                  } else {
+                    var arg1$10 = this$70.head__O();
+                    var h$3 = new $c_sci_$colon$colon(f$3(arg1$10), $m_sci_Nil$());
+                    var t$3 = h$3;
+                    var rest$3 = $as_sci_List(this$70.tail__O());
+                    while ((rest$3 !== $m_sci_Nil$())) {
+                      var arg1$11 = $n(rest$3).head__O();
+                      var nx$3 = new $c_sci_$colon$colon(f$3(arg1$11), $m_sci_Nil$());
+                      $n(t$3).sci_$colon$colon__f_next = nx$3;
+                      t$3 = nx$3;
+                      rest$3 = $as_sci_List($n(rest$3).tail__O())
+                    };
+                    var $$x14 = h$3
+                  };
+                  var this$71 = $n($$x14);
+                  return $n($n($$x16).intersect__sc_Set__sc_SetOps($m_sci_Set$().from__sc_IterableOnce__sci_Set(this$71))).isEmpty__Z()
                 } else {
                   return false
                 }
               }));
-              var this$70 = new $c_sc_Iterator$$anon$6(this$68, p$3, false);
-              var f$2 = new $c_sjsr_AnonFunction1(((rset$2) => {
+              var this$74 = new $c_sc_Iterator$$anon$6(this$72, p$3, false);
+              var f$4 = new $c_sjsr_AnonFunction1(((rset$2) => {
                 var rset$3 = $as_sci_List(rset$2);
                 return new $c_T3(a$4, sset$1, rset$3)
               }));
-              return new $c_sc_Iterator$$anon$9(this$70, f$2)
+              return new $c_sc_Iterator$$anon$9(this$74, f$4)
             }))(rcvs$1, arg1$1, a$4));
-            var xs = new $c_sc_Iterator$$anon$10(this$71, f$3);
-            this$72.addAll__sc_IterableOnce__scm_Growable(xs)
+            var xs = new $c_sc_Iterator$$anon$10(this$75, f$5);
+            this$76.addAll__sc_IterableOnce__scm_Growable(xs)
           };
           var xs$1 = $as_sc_IterableOnce($n(b$1).result__O());
-          this$73.addAll__sc_IterableOnce__scm_Growable(xs$1)
+          this$77.addAll__sc_IterableOnce__scm_Growable(xs$1)
         };
         return $as_sci_IndexedSeq($n(b).result__O())
       }
     };
     throw new $c_s_MatchError(x$1$8)
   }))));
-  var this$75 = $m_s_$less$colon$less$();
-  var combs = $as_sc_Iterable($n($$x5).flatten__F1__O(this$75.s_$less$colon$less$__f_singleton));
-  var this$76 = $n(combs);
-  $m_sci_Set$().from__sc_IterableOnce__sci_Set(this$76);
-  var this$77 = $n(combs);
-  return $as_sci_Set($n($n($m_sci_Set$().from__sc_IterableOnce__sci_Set(this$77)).withFilter__F1__sc_WithFilter(new $c_sjsr_AnonFunction1(((x$1$6$1) => {
+  var this$79 = $m_s_$less$colon$less$();
+  var combs = $as_sc_Iterable($n($$x5).flatten__F1__O(this$79.s_$less$colon$less$__f_singleton));
+  var this$80 = $n(combs);
+  $m_sci_Set$().from__sc_IterableOnce__sci_Set(this$80);
+  var this$81 = $n(combs);
+  return $as_sci_Set($n($n($m_sci_Set$().from__sc_IterableOnce__sci_Set(this$81)).withFilter__F1__sc_WithFilter(new $c_sjsr_AnonFunction1(((x$1$6$1) => {
     var x$1$11 = $as_T3(x$1$6$1);
     return ((x$1$11 !== null) && ($as_T($n(x$1$11).T3__f__1), $as_sci_List($n(x$1$11).T3__f__2), $as_sci_List($n(x$1$11).T3__f__3), true))
   })))).map__F1__O(new $c_sjsr_AnonFunction1(((x$1$7$1) => {
@@ -21093,84 +21175,39 @@ $c_Lateams_backend_Semantics$.prototype.nextSync__sci_Set__Lateams_backend_Seman
       var a$6 = $as_T($n(x$1$12).T3__f__1);
       var snds$3 = $as_sci_List($n(x$1$12).T3__f__2);
       var rcvs$3 = $as_sci_List($n(x$1$12).T3__f__3);
-      var this$78 = $n(snds$3);
-      var f$4 = ((_$7) => {
-        var _$7$1 = $as_T3(_$7);
-        return $as_T($n(_$7$1).T3__f__1)
-      });
-      if ((this$78 === $m_sci_Nil$())) {
-        var $$x13 = $m_sci_Nil$()
-      } else {
-        var arg1$8 = this$78.head__O();
-        var h$2 = new $c_sci_$colon$colon(f$4(arg1$8), $m_sci_Nil$());
-        var t$2 = h$2;
-        var rest$2 = $as_sci_List(this$78.tail__O());
-        while ((rest$2 !== $m_sci_Nil$())) {
-          var arg1$9 = $n(rest$2).head__O();
-          var nx$2 = new $c_sci_$colon$colon(f$4(arg1$9), $m_sci_Nil$());
-          $n(t$2).sci_$colon$colon__f_next = nx$2;
-          t$2 = nx$2;
-          rest$2 = $as_sci_List($n(rest$2).tail__O())
-        };
-        var $$x13 = h$2
-      };
-      var this$79 = $n($$x13);
-      var this$82 = $n($m_sci_Set$().from__sc_IterableOnce__sci_Set(this$79));
-      var this$80 = $n(rcvs$3);
-      var rest$3 = this$80;
-      var h$3 = null;
-      var t$3 = null;
-      while ((rest$3 !== $m_sci_Nil$())) {
-        var arg1$10 = $n(rest$3).head__O();
-        var _$8 = $as_T3(arg1$10);
-        var it$2 = $n($as_sc_IterableOnce($n(_$8).T3__f__3)).iterator__sc_Iterator();
-        while ($n(it$2).hasNext__Z()) {
-          var nx$3 = new $c_sci_$colon$colon($n(it$2).next__O(), $m_sci_Nil$());
-          if ((t$3 === null)) {
-            h$3 = nx$3
-          } else {
-            $n(t$3).sci_$colon$colon__f_next = nx$3
-          };
-          t$3 = nx$3
-        };
-        rest$3 = $as_sci_List($n(rest$3).tail__O())
-      };
-      var this$81 = $n(((h$3 === null) ? $m_sci_Nil$() : h$3));
-      var that$2 = $m_sci_Set$().from__sc_IterableOnce__sci_Set(this$81);
-      var from = $as_sci_Set(this$82.concat__sc_IterableOnce__sc_SetOps(that$2));
-      var this$83 = $n(rcvs$3);
-      var f$5 = ((_$9) => {
+      var this$82 = $n(snds$3);
+      var f$6 = ((_$9) => {
         var _$9$1 = $as_T3(_$9);
         return $as_T($n(_$9$1).T3__f__1)
       });
-      if ((this$83 === $m_sci_Nil$())) {
-        var $$x14 = $m_sci_Nil$()
+      if ((this$82 === $m_sci_Nil$())) {
+        var $$x17 = $m_sci_Nil$()
       } else {
-        var arg1$11 = this$83.head__O();
-        var h$4 = new $c_sci_$colon$colon(f$5(arg1$11), $m_sci_Nil$());
+        var arg1$12 = this$82.head__O();
+        var h$4 = new $c_sci_$colon$colon(f$6(arg1$12), $m_sci_Nil$());
         var t$4 = h$4;
-        var rest$4 = $as_sci_List(this$83.tail__O());
+        var rest$4 = $as_sci_List(this$82.tail__O());
         while ((rest$4 !== $m_sci_Nil$())) {
-          var arg1$12 = $n(rest$4).head__O();
-          var nx$4 = new $c_sci_$colon$colon(f$5(arg1$12), $m_sci_Nil$());
+          var arg1$13 = $n(rest$4).head__O();
+          var nx$4 = new $c_sci_$colon$colon(f$6(arg1$13), $m_sci_Nil$());
           $n(t$4).sci_$colon$colon__f_next = nx$4;
           t$4 = nx$4;
           rest$4 = $as_sci_List($n(rest$4).tail__O())
         };
-        var $$x14 = h$4
+        var $$x17 = h$4
       };
-      var this$84 = $n($$x14);
-      var this$87 = $n($m_sci_Set$().from__sc_IterableOnce__sci_Set(this$84));
-      var this$85 = $n(snds$3);
-      var rest$5 = this$85;
+      var this$83 = $n($$x17);
+      var this$86 = $n($m_sci_Set$().from__sc_IterableOnce__sci_Set(this$83));
+      var this$84 = $n(rcvs$3);
+      var rest$5 = this$84;
       var h$5 = null;
       var t$5 = null;
       while ((rest$5 !== $m_sci_Nil$())) {
-        var arg1$13 = $n(rest$5).head__O();
-        var _$10 = $as_T3(arg1$13);
-        var it$3 = $n($as_sc_IterableOnce($n(_$10).T3__f__3)).iterator__sc_Iterator();
-        while ($n(it$3).hasNext__Z()) {
-          var nx$5 = new $c_sci_$colon$colon($n(it$3).next__O(), $m_sci_Nil$());
+        var arg1$14 = $n(rest$5).head__O();
+        var _$10 = $as_T3(arg1$14);
+        var it$2 = $n($as_sc_IterableOnce($n(_$10).T3__f__3)).iterator__sc_Iterator();
+        while ($n(it$2).hasNext__Z()) {
+          var nx$5 = new $c_sci_$colon$colon($n(it$2).next__O(), $m_sci_Nil$());
           if ((t$5 === null)) {
             h$5 = nx$5
           } else {
@@ -21180,62 +21217,107 @@ $c_Lateams_backend_Semantics$.prototype.nextSync__sci_Set__Lateams_backend_Seman
         };
         rest$5 = $as_sci_List($n(rest$5).tail__O())
       };
-      var this$86 = $n(((h$5 === null) ? $m_sci_Nil$() : h$5));
-      var that$3 = $m_sci_Set$().from__sc_IterableOnce__sci_Set(this$86);
-      var to = $as_sci_Set(this$87.concat__sc_IterableOnce__sc_SetOps(that$3));
+      var this$85 = $n(((h$5 === null) ? $m_sci_Nil$() : h$5));
+      var that$2 = $m_sci_Set$().from__sc_IterableOnce__sci_Set(this$85);
+      var from = $as_sci_Set(this$86.concat__sc_IterableOnce__sc_SetOps(that$2));
+      var this$87 = $n(rcvs$3);
+      var f$7 = ((_$11) => {
+        var _$11$1 = $as_T3(_$11);
+        return $as_T($n(_$11$1).T3__f__1)
+      });
+      if ((this$87 === $m_sci_Nil$())) {
+        var $$x18 = $m_sci_Nil$()
+      } else {
+        var arg1$15 = this$87.head__O();
+        var h$6 = new $c_sci_$colon$colon(f$7(arg1$15), $m_sci_Nil$());
+        var t$6 = h$6;
+        var rest$6 = $as_sci_List(this$87.tail__O());
+        while ((rest$6 !== $m_sci_Nil$())) {
+          var arg1$16 = $n(rest$6).head__O();
+          var nx$6 = new $c_sci_$colon$colon(f$7(arg1$16), $m_sci_Nil$());
+          $n(t$6).sci_$colon$colon__f_next = nx$6;
+          t$6 = nx$6;
+          rest$6 = $as_sci_List($n(rest$6).tail__O())
+        };
+        var $$x18 = h$6
+      };
+      var this$88 = $n($$x18);
+      var this$91 = $n($m_sci_Set$().from__sc_IterableOnce__sci_Set(this$88));
+      var this$89 = $n(snds$3);
+      var rest$7 = this$89;
+      var h$7 = null;
+      var t$7 = null;
+      while ((rest$7 !== $m_sci_Nil$())) {
+        var arg1$17 = $n(rest$7).head__O();
+        var _$12 = $as_T3(arg1$17);
+        var it$3 = $n($as_sc_IterableOnce($n(_$12).T3__f__3)).iterator__sc_Iterator();
+        while ($n(it$3).hasNext__Z()) {
+          var nx$7 = new $c_sci_$colon$colon($n(it$3).next__O(), $m_sci_Nil$());
+          if ((t$7 === null)) {
+            h$7 = nx$7
+          } else {
+            $n(t$7).sci_$colon$colon__f_next = nx$7
+          };
+          t$7 = nx$7
+        };
+        rest$7 = $as_sci_List($n(rest$7).tail__O())
+      };
+      var this$90 = $n(((h$7 === null) ? $m_sci_Nil$() : h$7));
+      var that$3 = $m_sci_Set$().from__sc_IterableOnce__sci_Set(this$90);
+      var to = $as_sci_Set(this$91.concat__sc_IterableOnce__sc_SetOps(that$3));
       var self = new $c_Lateams_syntax_Program$GAct$IO(a$6, from, to);
-      var this$91 = $n(snds$3);
-      var f$6 = ((x$1$2$1) => {
+      var this$95 = $n(snds$3);
+      var f$8 = ((x$1$2$1) => {
         var x$1$13 = $as_T3(x$1$2$1);
         var a$7 = $as_T($n(x$1$13).T3__f__1);
         var b$2 = $as_Lateams_syntax_Program$Proc($n(x$1$13).T3__f__2);
         $as_sci_Set($n(x$1$13).T3__f__3);
         return new $c_T2(a$7, b$2)
       });
-      if ((this$91 === $m_sci_Nil$())) {
-        var $$x15 = $m_sci_Nil$()
+      if ((this$95 === $m_sci_Nil$())) {
+        var $$x19 = $m_sci_Nil$()
       } else {
-        var arg1$14 = this$91.head__O();
-        var h$6 = new $c_sci_$colon$colon(f$6(arg1$14), $m_sci_Nil$());
-        var t$6 = h$6;
-        var rest$6 = $as_sci_List(this$91.tail__O());
-        while ((rest$6 !== $m_sci_Nil$())) {
-          var arg1$15 = $n(rest$6).head__O();
-          var nx$6 = new $c_sci_$colon$colon(f$6(arg1$15), $m_sci_Nil$());
-          $n(t$6).sci_$colon$colon__f_next = nx$6;
-          t$6 = nx$6;
-          rest$6 = $as_sci_List($n(rest$6).tail__O())
+        var arg1$18 = this$95.head__O();
+        var h$8 = new $c_sci_$colon$colon(f$8(arg1$18), $m_sci_Nil$());
+        var t$8 = h$8;
+        var rest$8 = $as_sci_List(this$95.tail__O());
+        while ((rest$8 !== $m_sci_Nil$())) {
+          var arg1$19 = $n(rest$8).head__O();
+          var nx$8 = new $c_sci_$colon$colon(f$8(arg1$19), $m_sci_Nil$());
+          $n(t$8).sci_$colon$colon__f_next = nx$8;
+          t$8 = nx$8;
+          rest$8 = $as_sci_List($n(rest$8).tail__O())
         };
-        var $$x15 = h$6
+        var $$x19 = h$8
       };
-      var this$94 = $n($$x15);
-      var this$93 = $n(rcvs$3);
-      var f$7 = ((x$1$3$2) => {
+      var this$98 = $n($$x19);
+      var this$97 = $n(rcvs$3);
+      var f$9 = ((x$1$3$2) => {
         var x$1$14 = $as_T3(x$1$3$2);
         var a$8 = $as_T($n(x$1$14).T3__f__1);
         var b$3 = $as_Lateams_syntax_Program$Proc($n(x$1$14).T3__f__2);
         $as_sci_Set($n(x$1$14).T3__f__3);
         return new $c_T2(a$8, b$3)
       });
-      if ((this$93 === $m_sci_Nil$())) {
+      if ((this$97 === $m_sci_Nil$())) {
         var suffix = $m_sci_Nil$()
       } else {
-        var arg1$16 = this$93.head__O();
-        var h$7 = new $c_sci_$colon$colon(f$7(arg1$16), $m_sci_Nil$());
-        var t$7 = h$7;
-        var rest$7 = $as_sci_List(this$93.tail__O());
-        while ((rest$7 !== $m_sci_Nil$())) {
-          var arg1$17 = $n(rest$7).head__O();
-          var nx$7 = new $c_sci_$colon$colon(f$7(arg1$17), $m_sci_Nil$());
-          $n(t$7).sci_$colon$colon__f_next = nx$7;
-          t$7 = nx$7;
-          rest$7 = $as_sci_List($n(rest$7).tail__O())
+        var arg1$20 = this$97.head__O();
+        var h$9 = new $c_sci_$colon$colon(f$9(arg1$20), $m_sci_Nil$());
+        var t$9 = h$9;
+        var rest$9 = $as_sci_List(this$97.tail__O());
+        while ((rest$9 !== $m_sci_Nil$())) {
+          var arg1$21 = $n(rest$9).head__O();
+          var nx$9 = new $c_sci_$colon$colon(f$9(arg1$21), $m_sci_Nil$());
+          $n(t$9).sci_$colon$colon__f_next = nx$9;
+          t$9 = nx$9;
+          rest$9 = $as_sci_List($n(rest$9).tail__O())
         };
-        var suffix = h$7
+        var suffix = h$9
       };
-      var this$96 = $n(this$94.appendedAll__sc_IterableOnce__sci_List(suffix));
-      var this$95 = $m_s_$less$colon$less$();
-      var y$4 = $m_sci_Map$().from__sc_IterableOnce__sci_Map(this$96);
+      var this$100 = $n(this$98.appendedAll__sc_IterableOnce__sci_List(suffix));
+      var this$99 = $m_s_$less$colon$less$();
+      var y$4 = $m_sci_Map$().from__sc_IterableOnce__sci_Map(this$100);
       return new $c_T2(self, y$4)
     };
     throw new $c_s_MatchError(x$1$12)
@@ -21505,8 +21587,8 @@ $c_Lateams_backend_Semantics$.prototype.nextRcv__sci_Set__Lateams_backend_Semant
                         elem$1 = $m_s_None$()
                       } else {
                         var arg1$2 = this$31.get__O();
-                        var _$13 = $as_Lateams_syntax_Buffer(arg1$2);
-                        elem$1 = $n(_$13).$minus__T__s_Option(x241)
+                        var _$15 = $as_Lateams_syntax_Buffer(arg1$2);
+                        elem$1 = $n(_$15).$minus__T__s_Option(x241)
                       };
                       if ((i === end)) {
                         break
@@ -21566,8 +21648,8 @@ $c_Lateams_backend_Semantics$.prototype.nextRcv__sci_Set__Lateams_backend_Semant
                       var buffer = $m_s_None$()
                     } else {
                       var arg1$3 = this$49.s_Some__f_value;
-                      var _$14 = $as_Lateams_syntax_Buffer(arg1$3);
-                      var buffer = $n(_$14).$minus__T__s_Option(x241)
+                      var _$16 = $as_Lateams_syntax_Buffer(arg1$3);
+                      var buffer = $n(_$16).$minus__T__s_Option(x241)
                     };
                     var this$50 = $n(buffer);
                     if ((!this$50.isEmpty__Z())) {
@@ -21580,8 +21662,8 @@ $c_Lateams_backend_Semantics$.prototype.nextRcv__sci_Set__Lateams_backend_Semant
                       return $m_s_None$()
                     } else {
                       var arg1$5 = this$51.get__O();
-                      var _$15 = $as_Lateams_syntax_Buffer(arg1$5);
-                      return new $c_s_Some(new $c_T2(loc$1, _$15))
+                      var _$17 = $as_Lateams_syntax_Buffer(arg1$5);
+                      return new $c_s_Some(new $c_T2(loc$1, _$17))
                     }
                   }))));
                   return $p_Lateams_backend_Semantics$__updateOptSt__Lateams_syntax_Program$GAct__sci_Set__T__Lateams_syntax_Program$Proc__Lateams_backend_Semantics$St__sci_Set($m_Lateams_backend_Semantics$(), a, newBuffers, n$2, p$2, st)
@@ -21790,8 +21872,8 @@ $c_Lateams_backend_Semantics$.prototype.aritSys__T__Lateams_backend_Semantics$Ct
     var $$x1 = $m_s_None$()
   } else {
     var arg1 = this$1.get__O();
-    var _$19 = $as_Lateams_syntax_Program$MsgInfo(arg1);
-    var $$x1 = $n(_$19).Lateams_syntax_Program$MsgInfo__f_arity
+    var _$21 = $as_Lateams_syntax_Program$MsgInfo(arg1);
+    var $$x1 = $n(_$21).Lateams_syntax_Program$MsgInfo__f_arity
   };
   var this$2 = $n($$x1);
   if (this$2.isEmpty__Z()) {
@@ -21808,8 +21890,8 @@ $c_Lateams_backend_Semantics$.prototype.stype__T__Lateams_backend_Semantics$Ctx_
     var $$x1 = $m_s_None$()
   } else {
     var arg1 = this$1.get__O();
-    var _$20 = $as_Lateams_syntax_Program$MsgInfo(arg1);
-    var $$x1 = $n(_$20).Lateams_syntax_Program$MsgInfo__f_st
+    var _$22 = $as_Lateams_syntax_Program$MsgInfo(arg1);
+    var $$x1 = $n(_$22).Lateams_syntax_Program$MsgInfo__f_st
   };
   var this$2 = $n($$x1);
   return $as_Lateams_syntax_Program$SyncType((this$2.isEmpty__Z() ? $s_Lateams_syntax_Program$SyncType$__Internal__Lateams_syntax_Program$SyncType() : this$2.get__O()))
@@ -21870,124 +21952,127 @@ function $c_Lateams_frontend_CaosConfig$() {
   }));
   this.Lateams_frontend_CaosConfig$__f_parser = $f_F1__andThen__F1__F1(this$3, g);
   $n($m_s_package$().s_package$__f_List);
-  var $$x36 = $m_sr_ScalaRunTime$();
-  var $$x35 = $m_Lcaos_frontend_Configurator$();
+  var $$x38 = $m_sr_ScalaRunTime$();
+  var $$x37 = $m_Lcaos_frontend_Configurator$();
   var self = new $c_T2("coffee-sync", "acts\n  default: sync, 1->1;\n  coin; coffee;\n  // other supported examples:\n  // fifo\n  // unsorted\n  // fifo @ rcv,\n  // fifo @ snd\n  // fifo @ snd-rcv\n  // fifo @ global\n  // 1..3 -> 4...5\n  // 1 -> 0..*\n\nproc\n Usr  = coin!.tau.coffee?.Usr\n Mach = pub.coin?.coffee!.Mach\ninit\n Usr || Mach");
-  var $$x34 = $n($$x35).toExampleDesc__T2__Lcaos_frontend_Configurator$Example(new $c_T2(self, "Simple coffee with synchronous channels"));
-  var $$x33 = $m_Lcaos_frontend_Configurator$();
+  var $$x36 = $n($$x37).toExampleDesc__T2__Lcaos_frontend_Configurator$Example(new $c_T2(self, "Simple coffee with synchronous channels"));
+  var $$x35 = $m_Lcaos_frontend_Configurator$();
   var self$1 = new $c_T2("coffee-async", "acts\n  default: fifo, 1->1;\n  coin; coffee;\n  pub: 1->0;\n\nproc\n Usr  = coin!m.coffee?.Usr\n Mach = pub!.coin?.coffee!u.Mach\ninit\n u:Usr||m:Mach");
-  var $$x32 = $n($$x33).toExampleDesc__T2__Lcaos_frontend_Configurator$Example(new $c_T2(self$1, "Asynchronous version of the coffee machine with FIFO channels"));
-  var $$x31 = $m_Lcaos_frontend_Configurator$();
+  var $$x34 = $n($$x35).toExampleDesc__T2__Lcaos_frontend_Configurator$Example(new $c_T2(self$1, "Asynchronous version of the coffee machine with FIFO channels"));
+  var $$x33 = $m_Lcaos_frontend_Configurator$();
   var self$2 = new $c_T2("coffee-async-leave", "acts\n  default: fifo@rcv, 1->1;\n  coin; coffee;\n\nproc\n // User may leave\n Usr  = coin!m.coffee?.(leave+Usr)\n Mach = coin?.coffee!u.Mach\n // Add an extra coin\n Usr2 = coin!m.Usr\ninit\n u:Usr2||m:Mach");
-  var $$x30 = $n($$x31).toExampleDesc__T2__Lcaos_frontend_Configurator$Example(new $c_T2(self$2, "Variation of the asynchronous coffee machine with an extra coin and a terminating option, to create orphan messages."));
-  var $$x29 = $m_Lcaos_frontend_Configurator$();
+  var $$x32 = $n($$x33).toExampleDesc__T2__Lcaos_frontend_Configurator$Example(new $c_T2(self$2, "Variation of the asynchronous coffee machine with an extra coin and a terminating option, to create orphan messages."));
+  var $$x31 = $m_Lcaos_frontend_Configurator$();
   var self$3 = new $c_T2("race-sync", "acts\n  start:  1->2, sync;\n  finish: 1->1, sync;\nproc\n Ctr = start!.finish?.finish?.Ctr\n R = start?.finish!.R\ninit\n Ctr || R || R");
-  var $$x28 = $n($$x29).toExampleDesc__T2__Lcaos_frontend_Configurator$Example(new $c_T2(self$3, "Synchronous runner example, without internal actions"));
-  var $$x27 = $m_Lcaos_frontend_Configurator$();
+  var $$x30 = $n($$x31).toExampleDesc__T2__Lcaos_frontend_Configurator$Example(new $c_T2(self$3, "Synchronous runner example, without internal actions"));
+  var $$x29 = $m_Lcaos_frontend_Configurator$();
   var self$4 = new $c_T2("race@rcv", "acts\n  start:  1->2, fifo@rcv;\n  finish: 2->1, fifo@rcv;\nproc\n Ctr = start!r1,r2.finish?.Ctr\n R = start?.finish!c.R\ninit\n c:Ctr || r1:R || r2:R");
-  var $$x26 = $n($$x27).toExampleDesc__T2__Lcaos_frontend_Configurator$Example(new $c_T2(self$4, "Race async - both actions send asynchronously, with a buffer for each receiver. This results in more states (10) than the synchronous version (2)."));
-  var $$x25 = $m_Lcaos_frontend_Configurator$();
+  var $$x28 = $n($$x29).toExampleDesc__T2__Lcaos_frontend_Configurator$Example(new $c_T2(self$4, "Race async - both actions send asynchronously, with a buffer for each receiver. This results in more states (10) than the synchronous version (2)."));
+  var $$x27 = $m_Lcaos_frontend_Configurator$();
   var self$5 = new $c_T2("race@snd", "acts\n  start:  1->2, fifo@snd;\n  finish: 2->1, fifo@snd;\nproc\n Ctr = start!.finish?r1,r2.Ctr\n R = start?c.finish!.R\ninit\n c:Ctr || r1:R || r2:R");
-  var $$x24 = $n($$x25).toExampleDesc__T2__Lcaos_frontend_Configurator$Example(new $c_T2(self$5, "Race async - both actions send asynchronously, with a buffer for each sender. This is problematic because a runner can start, finish, and start again, consuming a start message that was meant to the other runner (causing a deadlock)."));
-  var $$x23 = $m_Lcaos_frontend_Configurator$();
+  var $$x26 = $n($$x27).toExampleDesc__T2__Lcaos_frontend_Configurator$Example(new $c_T2(self$5, "Race async - both actions send asynchronously, with a buffer for each sender. This is problematic because a runner can start, finish, and start again, consuming a start message that was meant to the other runner (causing a deadlock)."));
+  var $$x25 = $m_Lcaos_frontend_Configurator$();
   var self$6 = new $c_T2("race@global", "acts\n  start:  1->2, fifo@global;\n  finish: 2->1, fifo@global;\nproc\n Ctr = start!.finish?.Ctr\n R = start?.finish!.R\ninit\n Ctr || R || R");
-  var $$x22 = $n($$x23).toExampleDesc__T2__Lcaos_frontend_Configurator$Example(new $c_T2(self$6, "Race async - both actions send asynchronously, with a single shared FIFO buffer for eveyone. This results in more states (9) than the synchronous version (2), and one less than the receiver, and allows a runner to start twice before the other starts."));
-  var $$x21 = $m_Lcaos_frontend_Configurator$();
+  var $$x24 = $n($$x25).toExampleDesc__T2__Lcaos_frontend_Configurator$Example(new $c_T2(self$6, "Race async - both actions send asynchronously, with a single shared FIFO buffer for eveyone. This results in more states (9) than the synchronous version (2), and one less than the receiver, and allows a runner to start twice before the other starts."));
+  var $$x23 = $m_Lcaos_frontend_Configurator$();
   var self$7 = new $c_T2("race-sync-async", "\nacts\n start:  1->2, sync;\n finish: 2->1, fifo@rcv;\nproc\n Ctr = start!.finish?.Ctr\n R = start?.\n     finish!c.R\ninit\n c:Ctr || r1:R || r2:R");
-  var $$x20 = $n($$x21).toExampleDesc__T2__Lcaos_frontend_Configurator$Example(new $c_T2(self$7, "Race sync & async - <code>start</code> action sends synchronously, while the <code>finish</code> action sends asynchronously, with a single FIFO buffer at the controller. This results in a very small specification and state space, probably closer to the developer's intention."));
-  var $$x19 = $m_Lcaos_frontend_Configurator$();
+  var $$x22 = $n($$x23).toExampleDesc__T2__Lcaos_frontend_Configurator$Example(new $c_T2(self$7, "Race sync & async - <code>start</code> action sends synchronously, while the <code>finish</code> action sends asynchronously, with a single FIFO buffer at the controller. This results in a very small specification and state space, probably closer to the developer's intention."));
+  var $$x21 = $m_Lcaos_frontend_Configurator$();
   var self$8 = new $c_T2("race@unbounded", "acts\n  start:  1->2, sync;\n  rest:   1->2, fifo@rcv;\n  finish: 2->1, fifo@rcv;\nproc\n Ctr = start!.finish?.Ctr\n     + rest!r1,r2.Ctr\n R = start?.finish!c.R\n   + rest?.R\ninit\n c:Ctr || r1:R || r2:R");
-  var $$x18 = $n($$x19).toExampleDesc__T2__Lcaos_frontend_Configurator$Example(new $c_T2(self$8, "Variation of the race example with an unbounded fifo growing forever."));
-  var $$x17 = $m_Lcaos_frontend_Configurator$();
+  var $$x20 = $n($$x21).toExampleDesc__T2__Lcaos_frontend_Configurator$Example(new $c_T2(self$8, "Variation of the race example with an unbounded fifo growing forever."));
+  var $$x19 = $m_Lcaos_frontend_Configurator$();
   var self$9 = new $c_T2("race@errors", "acts start:  1->2, sync;\n     finish: 2->1, fifo@snd;\nproc Ctr = start!.finish?r1.Ctr\n\t\t R = start?.finish!c.R\ninit c:Ctr || r1:R || r2:R");
-  var $$x16 = $n($$x17).toExampleDesc__T2__Lcaos_frontend_Configurator$Example(new $c_T2(self$9, "Race variation with type errors (ill-formed)."));
-  var $$x15 = $m_Lcaos_frontend_Configurator$();
+  var $$x18 = $n($$x19).toExampleDesc__T2__Lcaos_frontend_Configurator$Example(new $c_T2(self$9, "Race variation with type errors (ill-formed)."));
+  var $$x17 = $m_Lcaos_frontend_Configurator$();
   var self$10 = new $c_T2("race@bt-error", "acts\n  start:  1->2, fifo@global;\n  finish: 2->1, unsorted@global;\nproc\n Ctr = start!.finish?.Ctr\n R = start?.finish!.R\ninit\n c:Ctr || r1:R || r2:R");
-  var $$x14 = $n($$x15).toExampleDesc__T2__Lcaos_frontend_Configurator$Example(new $c_T2(self$10, "Race variation with buffer-type errors (ill-formed)."));
-  var $$x13 = $m_Lcaos_frontend_Configurator$();
+  var $$x16 = $n($$x17).toExampleDesc__T2__Lcaos_frontend_Configurator$Example(new $c_T2(self$10, "Race variation with buffer-type errors (ill-formed)."));
+  var $$x15 = $m_Lcaos_frontend_Configurator$();
   var self$11 = new $c_T2("race-protocol", "acts\n  start:  1->2, sync;\n  finish: 2->1, fifo@snd;\n\nprot\n  Race = ctr -> r1,r2:start.\n         r1,r2 -> ctr:finish.\n         Race\ninit\n  Race");
-  var $$x12 = $n($$x13).toExampleDesc__T2__Lcaos_frontend_Configurator$Example(new $c_T2(self$11, "Race variation where the protocol is described in a new \"prot\" block, communicating with an existing process."));
+  var $$x14 = $n($$x15).toExampleDesc__T2__Lcaos_frontend_Configurator$Example(new $c_T2(self$11, "Race variation where the protocol is described in a new \"prot\" block, communicating with an existing process."));
+  var $$x13 = $m_Lcaos_frontend_Configurator$();
+  var self$12 = new $c_T2("race-protocol-log", "acts\n  start:  1->2, sync;\n  finish: 2->1, fifo@snd;\n  log; // default is 1->1, sync;\n\nproc\n\t// receiving logs from the Race\n  Logger = log? . Logger\nprot\n  Race = ctr -> r1,r2:start.\n         r1,r2 -> ctr:finish.\n         ctr->[_]:log. // or \"ctr->[srv]:log.\"\n         Race\ninit\n  Race || srv:Logger");
+  var $$x12 = $n($$x13).toExampleDesc__T2__Lcaos_frontend_Configurator$Example(new $c_T2(self$12, "Race variation where the protocol is described in a new \"prot\" block, communicating with an existing process. The protocol also sends a log message to a logger process, which is defined in the \"proc\" block."));
   var $$x11 = $m_Lcaos_frontend_Configurator$();
-  var self$12 = new $c_T2("race-protocol-log", "acts\n  start:  1->2, sync;\n  finish: 2->1, fifo@snd;\n  log; // default is 1->1, sync;\n\nproc\n\t// receiving logs from the Race\n  Logger = log? . Logger\nprot\n  Race = ctr -> r1,r2:start.\n         r1,r2 -> ctr:finish.\n         log!ctr. // or \"log!ctr-srv.\"\n         Race\ninit\n  Race || srv:Logger");
-  var $$x10 = $n($$x11).toExampleDesc__T2__Lcaos_frontend_Configurator$Example(new $c_T2(self$12, "Race variation where the protocol is described in a new \"prot\" block, communicating with an existing process. The protocol also sends a log message to a logger process, which is defined in the \"proc\" block."));
-  var $$x9 = $m_Lcaos_frontend_Configurator$();
   var self$13 = new $c_T2("By corinne", "acts\n  default: sync; //fifo@rcv; // fifo@global (prob)\n  req; res; ok; cnt;\n  noRef; ref; bye;\n\nprot\n\tP0 = c->s:req\n  \t  .s->c:res\n    \t.P2\n  P0 = c->s:req\n      .s->c:res\n      .P2\n  P2 = s->l:cnt.P3\n  P3 = c->s:ok .P0\n     + c->s:ref.P4\n     + c->s:bye\n      .s->l:bye\n  P4 = s->c:res  .P2\n     + s->c:noRef.P3\n\ninit\n\tP0");
-  var $$x8 = $n($$x9).toExampleDesc__T2__Lcaos_frontend_Configurator$Example(new $c_T2(self$13, "Example borrowed from [1] used to demonstrate the Corinne tool for choreographic automata. In Corine interactions are synchronous, hence variations with asynchronous communication of the same protocol are only possible in ATeam.</br></br> [1] Orlando S., Pasquale V.D., Barbanera F., Lanese I., Tuosto E. (2021). <a href=\"https://doi.org/10.1007/978-3-030-90636-8_5\">Corinne, a Tool for Choreography Automata</a>. Cham : Springer Science and Business Media Deutschland GmbH."));
-  var $$x7 = $m_Lcaos_frontend_Configurator$();
+  var $$x10 = $n($$x11).toExampleDesc__T2__Lcaos_frontend_Configurator$Example(new $c_T2(self$13, "Example borrowed from [1] used to demonstrate the Corinne tool for choreographic automata. In Corine interactions are synchronous, hence variations with asynchronous communication of the same protocol are only possible in ATeam.</br></br> [1] Orlando S., Pasquale V.D., Barbanera F., Lanese I., Tuosto E. (2021). <a href=\"https://doi.org/10.1007/978-3-030-90636-8_5\">Corinne, a Tool for Choreography Automata</a>. Cham : Springer Science and Business Media Deutschland GmbH."));
+  var $$x9 = $m_Lcaos_frontend_Configurator$();
   var self$14 = new $c_T2("priority-queue", "// Illustrating priority queues\nacts\n\tdefault: prioqueue@rcv;\n           //fifo@rcv;\n  a:  1->1;\n  b: 1->1;\nproc\n A = a!c.a!c\n B = b!c\n C = a?.C + b?.C\n \ninit\n a:A || b:B || c:C");
-  var $$x6 = $n($$x7).toExampleDesc__T2__Lcaos_frontend_Configurator$Example(new $c_T2(self$14, "Example of a system with a priority queue, where the order of messages is not FIFO but based on the lexicographic order of their names. In this example, the message 'a' has higher priority than 'b', so if both are sent, 'a' will be received first."));
-  var $$x5 = $m_Lcaos_frontend_Configurator$();
+  var $$x8 = $n($$x9).toExampleDesc__T2__Lcaos_frontend_Configurator$Example(new $c_T2(self$14, "Example of a system with a priority queue, where the order of messages is not FIFO but based on the lexicographic order of their names. In this example, the message 'a' has higher priority than 'b', so if both are sent, 'a' will be received first."));
+  var $$x7 = $m_Lcaos_frontend_Configurator$();
   var self$15 = new $c_T2("2PC async", "acts\n\t// 1st phase\n  ask: fifo@snd, 1->2;\n  ok:  fifo@rcv, 1->1;\n  ko:  fifo@rcv, 1->1; \n  // 2nd phase\n  commit: fifo@snd, 1->2;\n  fail:   fifo@snd, 1->2;\ninit\n l:Leader || p1:Part || p2:Part\nproc\n Leader  = ask!.Get2\n Get2 = ok?.Get1 + ko?.NGet1\n Get1 = ok?.commit!.Leader +\n        ko?.fail!.Leader\n NGet1 = ok?.fail!.Leader +\n         ko?.fail!.Leader\n Part = ask?l.(ok!l.Repl +\n               ko!l.Repl)\n Repl = commit?l.work.Part +\n        fail?l.Part");
-  var $$x4 = $n($$x5).toExampleDesc__T2__Lcaos_frontend_Configurator$Example(new $c_T2(self$15, "Asynchronous model of the distributed two phase protocol (2PC)"));
-  var $$x3 = $m_Lcaos_frontend_Configurator$();
+  var $$x6 = $n($$x7).toExampleDesc__T2__Lcaos_frontend_Configurator$Example(new $c_T2(self$15, "Asynchronous model of the distributed two phase protocol (2PC)"));
+  var $$x5 = $m_Lcaos_frontend_Configurator$();
   var self$16 = new $c_T2("2PC sync", "acts\n\t// 1st phase\n  ask: sync, 1->2;\n  ok:  sync, 1->1;\n  ko:  sync, 1->1; \n  // 2nd phase\n  commit: sync, 1->2;\n  fail:   sync, 1->2;\ninit\n l:Leader || p1:Part || p2:Part\nproc\n Leader  = ask!.Get2\n Get2 = ok?.Get1 + ko?.NGet1\n Get1 = ok?.commit!.Leader +\n        ko?.fail!.Leader\n NGet1 = ok?.fail!.Leader +\n         ko?.fail!.Leader\n Part = ask?l.(ok!l.Repl +\n               ko!l.Repl)\n Repl = commit?l.work.Part +\n        fail?l.Part");
-  var $$x2 = $n($$x3).toExampleDesc__T2__Lcaos_frontend_Configurator$Example(new $c_T2(self$16, "Synchronous version of the distributed two phase protocol (2PC)"));
-  var $$x1 = $m_Lcaos_frontend_Configurator$();
+  var $$x4 = $n($$x5).toExampleDesc__T2__Lcaos_frontend_Configurator$Example(new $c_T2(self$16, "Synchronous version of the distributed two phase protocol (2PC)"));
+  var $$x3 = $m_Lcaos_frontend_Configurator$();
   var self$17 = new $c_T2("healthcare-sync", "acts\n  default: sync; // fifo@snd-rcv;\n  fndCor; assRes; perFunc; mkPropRHS; gvCrite; proAcc; chkAut; rptAut; chkPol; confChkPol; proCriteEV; confCriteEV; seekAcc; forAcc; perInvs; rptInvs; decAcc; grntAcc; manVer; chkAutAcc; tecAss; rptTec; tcAss; rtTec; rprTec; sndPro; takAct; rptMon;\n\nproc\n  GDH =   fndCor!rC. \n          assRes!rCOO. \n          perFunc!rCOO. \n          Loop1GDH  | Loop3GDH | Loop5GDH\n  Loop1GDH = proAcc?rCOO. Loop1GDH\n  Loop3GDH = chkPol?rCOO. confChkPol!rCOO. Loop3GDH\n  Loop5GDH = seekAcc?lHA. forAcc!rCOO.  \n          (Loop5GDH\n           +\n           Loop51GDH)\n  Loop51GDH= (sndPro?rCOO.\n              takAct!lHA.\n              Loop5GDH\n              +\n              rptMon?rCOO.\n              takAct!lHA.\n              Loop5GDH)\n\n  RC =  fndCor?gDH. \n        mkPropRHS?rCOO. \n        gvCrite!rHS.\n        Loop4RC\n  Loop4RC = proCriteEV?oTAM. confCriteEV!oTAM. Loop4RC\n\n\n  RCOO = assRes?gDH. \n         perFunc?gDH. \n         mkPropRHS!rC. \n         Loop1RCOO | Loop2RCOO | Loop3RCOO | Loop5RCOO\n  Loop1RCOO = proAcc!gDH. Loop1RCOO\n  Loop2RCOO = chkAut!aC. rptAut?aC. Loop2RCOO\n  Loop3RCOO = chkPol!gDH. confChkPol?gDH. Loop3RCOO\n  Loop5RCOO = forAcc?gDH. perInvs!hAS. rptInvs?hAS.\n          ((decAcc!lHA. Loop5RCOO)\n           +\n           (grntAcc!lHA. manVer!oTA. Loop51RCOO +\n            manVer!oTA. grntAcc!lHA. Loop51RCOO))\n  Loop51RCOO = rprTec?oTAM.\n          ( sndPro!gDH. Loop5RCOO\n            +\n            rptMon!gDH. Loop5RCOO)\n\n  RHS = gvCrite?rC\n\n  AC = chkAut?rCOO. rptAut!rCOO. AC\n\n  OTAM = Loop4OTAM | Loop5OTAM\n  Loop4OTAM = proCriteEV!rC. confCriteEV?rC. Loop4OTAM\n  Loop5OTAM = chkAutAcc?oTA.\n     tecAss!eV. rptTec?eV.\n     tcAss!eT.  rtTec?eT.\n     rprTec!rCOO. Loop5OTAM\n\n  LHA = seekAcc!gDH.      \n          ((decAcc?rCOO. LHA)\n           +\n           (grntAcc?rCOO. takAct?gDH. LHA))\n\n  OTA = manVer?rCOO. chkAutAcc?oTAM. OTA\n\n  ET = tcAss?oTAM. rtTec!oTAM. ET\n\n  EV =  tecAss?oTAM. rptTec!oTAM. ET\n\n  HAS = perInvs?rCOO. rptInvs!rCOO. HAS\n\ninit\n  rC:RC || gDH:GDH || rCOO:RCOO || rHS:RHS ||\n  aC:AC || lHA:LHA || oTAM:OTAM || oTA:OTA ||\n  eT:ET || eV:EV   || hAS:HAS");
-  var elems = $n($$x36).wrapRefArray__AO__sci_ArraySeq(new ($d_Lcaos_frontend_Configurator$Example.getArrayOf().constr)([$$x34, $$x32, $$x30, $$x28, $$x26, $$x24, $$x22, $$x20, $$x18, $$x16, $$x14, $$x12, $$x10, $$x8, $$x6, $$x4, $$x2, $n($$x1).toExampleDesc__T2__Lcaos_frontend_Configurator$Example(new $c_T2(self$17, "Healthcare example (realisable version), from Pal et al. in an ICTAC'25 publication using pomsets to analyse realisability. Our version uses synchronous communication, also described by Pal et al. When using instead asynchronous communication, an unbounded buffer is found."))]));
+  var $$x2 = $n($$x3).toExampleDesc__T2__Lcaos_frontend_Configurator$Example(new $c_T2(self$17, "Healthcare example (realisable version), from Pal et al. in an ICTAC'25 publication using pomsets to analyse realisability. Our version uses synchronous communication, also described by Pal et al. When using instead asynchronous communication, an unbounded buffer is found."));
+  var $$x1 = $m_Lcaos_frontend_Configurator$();
+  var self$18 = new $c_T2("healthcare-prot (wip)", "acts\n  default: sync; // fifo@snd-rcv;\n\tfndcor; assres; perfunc;\n  mkproprhs; gvcrite; proacc;\n  chkaut; rptaut; chkpol; confchkpol;\n  confcriteev; seekacc; proCriteev; \n  foracc; perinvs; rptinvs; decacc; grntacc; manver; chkautacc; tecass; rpttec; tcass; rttec; rprtec; sndpro; takact; rptmon;\n\nprot\nGi = gdh->rc: fndcor.gdh->rcoo: assres.gdh->rcoo: perfunc.\n     rcoo->rc: mkproprhs. rc->rhs : gvcrite . Gta\n\nGta = Gr1\n   | Gr2\n   | Gr3\n   | Gr4\n   | Ga\n\nGr1 = rcoo ->gdh: proacc. Gr1\nGr2 = rcoo -> ac: chkout. ac->rcoo: rptinvs. Gr2\nGr3 = rcoo->ghd: chkpol. ghd->rcoo: confchkpol. Gr3\nGr4 = rc -> otm: proCriteev.rc->otam: confcriteev. Gr4\n\nGa = lha->gdh: seekacc. gdh->rcoo: foracc.\n     rcoo->has: perinvs. has->rcoo: rtpinvs. (\n        rcoo->lha: decacc. Ga +\n        rcoo->lha: gnrtacc. rcoo->ota: manver. Ga2 +\n        rcoo->ota: manver. rcoo->lha: gnrtacc. Ga2\n      )\nGa2 = // Ga3.\n      rcoo->gdh: sndpro. Ga +\n      rcoo->gdh: rptmon. gdh -> lha: takact. Ga\n\ninit\n  Gi");
+  var elems = $n($$x38).wrapRefArray__AO__sci_ArraySeq(new ($d_Lcaos_frontend_Configurator$Example.getArrayOf().constr)([$$x36, $$x34, $$x32, $$x30, $$x28, $$x26, $$x24, $$x22, $$x20, $$x18, $$x16, $$x14, $$x12, $$x10, $$x8, $$x6, $$x4, $$x2, $n($$x1).toExampleDesc__T2__Lcaos_frontend_Configurator$Example(new $c_T2(self$18, "Healthcare example (experiment with protocols), from Pal et al. in an ICTAC'25 publication using pomsets to analyse realisability. Our version uses synchronous communication, also described by Pal et al. When using instead asynchronous communication, an unbounded buffer is found."))]));
   this.Lateams_frontend_CaosConfig$__f_examples = $m_sci_Nil$().prependedAll__sc_IterableOnce__sci_List(elems);
   $n($m_s_package$().s_package$__f_List);
-  var $$x53 = $m_sr_ScalaRunTime$();
+  var $$x55 = $m_sr_ScalaRunTime$();
   var a = new $c_sjsr_AnonFunction1(((x) => {
     var x$1 = $as_Lateams_syntax_Program$ASystem(x);
-    var this$78 = $n($m_Lateams_backend_TypeCheck$().check__Lateams_syntax_Program$ASystem__sci_Set(x$1));
-    return $m_sci_Seq$().from__sc_IterableOnce__sci_Seq(this$78)
+    var this$82 = $n($m_Lateams_backend_TypeCheck$().check__Lateams_syntax_Program$ASystem__sci_Set(x$1));
+    return $m_sci_Seq$().from__sc_IterableOnce__sci_Seq(this$82)
   }));
   var y = new $c_Lcaos_frontend_widgets_WidgetInfo$Analyse(a);
-  var $$x52 = new $c_T2("check well-formed", y);
-  var this$84 = $n($m_Lcaos_frontend_Configurator$().view__F1__Lcaos_view_ViewType__Lcaos_frontend_widgets_WidgetInfo(new $c_sjsr_AnonFunction1(((s) => {
+  var $$x54 = new $c_T2("check well-formed", y);
+  var this$88 = $n($m_Lcaos_frontend_Configurator$().view__F1__Lcaos_view_ViewType__Lcaos_frontend_widgets_WidgetInfo(new $c_sjsr_AnonFunction1(((s) => {
     var s$1 = $as_Lateams_syntax_Program$ASystem(s);
     return $m_Lateams_syntax_Show$().apply__Lateams_syntax_Program$ASystem__T(s$1)
   })), new $c_Lcaos_view_Code("haskell")));
-  var y$1 = $f_Lcaos_frontend_widgets_WidgetInfo__moveTo__I__Lcaos_frontend_widgets_WidgetInfo(this$84, 1);
-  var $$x51 = new $c_T2("View pretty data", y$1);
+  var y$1 = $f_Lcaos_frontend_widgets_WidgetInfo__moveTo__I__Lcaos_frontend_widgets_WidgetInfo(this$88, 1);
+  var $$x53 = new $c_T2("View pretty data", y$1);
   var y$2 = $m_Lcaos_frontend_Configurator$().view__F1__Lcaos_view_ViewType__Lcaos_frontend_widgets_WidgetInfo(new $c_sjsr_AnonFunction1(((x$2) => {
     var x$3 = $as_Lateams_syntax_Program$ASystem(x$2);
     return $m_Lateams_backend_FindStructure$().apply__Lateams_syntax_Program$ASystem__T(x$3)
   })), $m_Lcaos_view_Mermaid$());
-  var $$x50 = new $c_T2("Architectural view (WiP)", y$2);
+  var $$x52 = new $c_T2("Architectural view (WiP)", y$2);
   var y$3 = $m_Lcaos_frontend_Configurator$().view__F1__Lcaos_view_ViewType__Lcaos_frontend_widgets_WidgetInfo(new $c_sjsr_AnonFunction1(((x$3$1) => {
     var x$4 = $as_Lateams_syntax_Program$ASystem(x$3$1);
-    var $$x48 = $m_Lateams_backend_BehaviourCheck$();
-    var this$89 = $n($m_s_Predef$().s_Predef$__f_Map);
+    var $$x50 = $m_Lateams_backend_BehaviourCheck$();
+    var this$93 = $n($m_s_Predef$().s_Predef$__f_Map);
     var elems$1 = $m_sr_ScalaRunTime$().wrapRefArray__AO__sci_ArraySeq(new ($d_T2.getArrayOf().constr)([]));
-    var buffers = this$89.from__sc_IterableOnce__sci_Map(elems$1);
-    var this$91 = $n($as_sc_IterableOnceOps($n($n($$x48).randomWalk__Lateams_backend_Semantics$St__I__T3(new $c_Lateams_backend_Semantics$St(x$4, buffers), 2000)).T3__f__3));
-    return $f_sc_IterableOnceOps__mkString__T__T__T__T(this$91, "", "\n", "")
+    var buffers = this$93.from__sc_IterableOnce__sci_Map(elems$1);
+    var this$95 = $n($as_sc_IterableOnceOps($n($n($$x50).randomWalk__Lateams_backend_Semantics$St__I__T3(new $c_Lateams_backend_Semantics$St(x$4, buffers), 2000)).T3__f__3));
+    return $f_sc_IterableOnceOps__mkString__T__T__T__T(this$95, "", "\n", "")
   })), $m_Lcaos_view_Text$());
-  var $$x49 = new $c_T2("Well-behaved?", y$3);
-  var this$99 = $n($m_Lcaos_frontend_Configurator$().view__F1__Lcaos_view_ViewType__Lcaos_frontend_widgets_WidgetInfo(new $c_sjsr_AnonFunction1(((x$4$1) => {
+  var $$x51 = new $c_T2("Well-behaved?", y$3);
+  var this$103 = $n($m_Lcaos_frontend_Configurator$().view__F1__Lcaos_view_ViewType__Lcaos_frontend_widgets_WidgetInfo(new $c_sjsr_AnonFunction1(((x$4$1) => {
     var x$5 = $as_Lateams_syntax_Program$ASystem(x$4$1);
     try {
-      var $$x46 = $m_Lateams_backend_BehaviourCheck$();
-      var this$94 = $n($m_s_Predef$().s_Predef$__f_Map);
+      var $$x48 = $m_Lateams_backend_BehaviourCheck$();
+      var this$98 = $n($m_s_Predef$().s_Predef$__f_Map);
       var elems$2 = $m_sr_ScalaRunTime$().wrapRefArray__AO__sci_ArraySeq(new ($d_T2.getArrayOf().constr)([]));
-      var buffers$1 = this$94.from__sc_IterableOnce__sci_Map(elems$2);
-      var this$97 = $n($as_sci_List($n($n($$x46).randomWalk__Lateams_backend_Semantics$St__I__T3(new $c_Lateams_backend_Semantics$St(x$5, buffers$1), 2000)).T3__f__3));
+      var buffers$1 = this$98.from__sc_IterableOnce__sci_Map(elems$2);
+      var this$101 = $n($as_sci_List($n($n($$x48).randomWalk__Lateams_backend_Semantics$St__I__T3(new $c_Lateams_backend_Semantics$St(x$5, buffers$1), 2000)).T3__f__3));
       var p = new $c_sjsr_AnonFunction1(((_$1) => {
         var _$1$1 = $as_T(_$1);
-        var this$96 = $n(_$1$1);
-        return ((this$96.length >= 0) && ($as_T(this$96.substring(0, 8)) === "[strong-"))
+        var this$100 = $n(_$1$1);
+        return ((this$100.length >= 0) && ($as_T(this$100.substring(0, 8)) === "[strong-"))
       }));
-      var strs = $p_sci_List__filterCommon__F1__Z__sci_List(this$97, p, true);
+      var strs = $p_sci_List__filterCommon__F1__Z__sci_List(this$101, p, true);
       if ($n(strs).isEmpty__Z()) {
         return "No problems found (except possible responsiveness/receptiveness issues, which are hidden)."
       } else {
-        var this$98 = $n(strs);
-        return $f_sc_IterableOnceOps__mkString__T__T__T__T(this$98, "", "\n", "")
+        var this$102 = $n(strs);
+        return $f_sc_IterableOnceOps__mkString__T__T__T__T(this$102, "", "\n", "")
       }
     } catch (e) {
       var e$2 = ((e instanceof $c_jl_Throwable) ? e : new $c_sjs_js_JavaScriptException(e));
       return ("Well-formedness error while checking behaviour:\n" + e$2.getMessage__T())
     }
   })), $m_Lcaos_view_Text$()));
-  var y$4 = $f_Lcaos_frontend_widgets_WidgetInfo__expand__Lcaos_frontend_widgets_WidgetInfo(this$99);
-  var $$x47 = new $c_T2("Well-behaved? (without responsiveness/receptiveness)", y$4);
-  var this$104 = $n($m_Lcaos_frontend_Configurator$().steps__F1__Lcaos_sos_SOS__F1__F1__Lcaos_view_ViewType__Lcaos_frontend_widgets_WidgetInfo(new $c_sjsr_AnonFunction1(((e$1) => {
+  var y$4 = $f_Lcaos_frontend_widgets_WidgetInfo__expand__Lcaos_frontend_widgets_WidgetInfo(this$103);
+  var $$x49 = new $c_T2("Well-behaved? (without responsiveness/receptiveness)", y$4);
+  var this$108 = $n($m_Lcaos_frontend_Configurator$().steps__F1__Lcaos_sos_SOS__F1__F1__Lcaos_view_ViewType__Lcaos_frontend_widgets_WidgetInfo(new $c_sjsr_AnonFunction1(((e$1) => {
     var e$3 = $as_Lateams_syntax_Program$ASystem(e$1);
-    var this$102 = $n($m_s_Predef$().s_Predef$__f_Map);
+    var this$106 = $n($m_s_Predef$().s_Predef$__f_Map);
     var elems$3 = $m_sr_ScalaRunTime$().wrapRefArray__AO__sci_ArraySeq(new ($d_T2.getArrayOf().constr)([]));
-    var buffers$2 = this$102.from__sc_IterableOnce__sci_Map(elems$3);
+    var buffers$2 = this$106.from__sc_IterableOnce__sci_Map(elems$3);
     return new $c_Lateams_backend_Semantics$St(e$3, buffers$2)
   })), $m_Lateams_backend_Semantics$(), new $c_sjsr_AnonFunction1(((x$5$1) => {
     var x$6 = $as_Lateams_backend_Semantics$St(x$5$1);
@@ -21996,8 +22081,8 @@ function $c_Lateams_frontend_CaosConfig$() {
     var _$2$1 = $as_Lateams_syntax_Program$GAct(_$2);
     return $m_Lateams_syntax_Show$().apply__O__T(_$2$1)
   })), $m_Lcaos_view_Text$()));
-  var y$5 = $f_Lcaos_frontend_widgets_WidgetInfo__expand__Lcaos_frontend_widgets_WidgetInfo(this$104);
-  var $$x45 = new $c_T2("Run semantics", y$5);
+  var y$5 = $f_Lcaos_frontend_widgets_WidgetInfo__expand__Lcaos_frontend_widgets_WidgetInfo(this$108);
+  var $$x47 = new $c_T2("Run semantics", y$5);
   var y$6 = $m_Lcaos_frontend_Configurator$().steps__F1__Lcaos_sos_SOS__F1__F1__Lcaos_view_ViewType__Lcaos_frontend_widgets_WidgetInfo(new $c_sjsr_AnonFunction1(((as) => {
     var as$1 = $as_Lateams_syntax_Program$ASystem(as);
     return $m_Lateams_backend_HistSemantics$().initial__Lateams_syntax_Program$ASystem__Lateams_backend_HistSemantics$HSt(as$1)
@@ -22008,12 +22093,12 @@ function $c_Lateams_frontend_CaosConfig$() {
     var _$3$1 = $as_Lateams_syntax_Program$GAct(_$3);
     return $m_Lateams_syntax_Show$().apply__O__T(_$3$1)
   })), $m_Lcaos_view_Mermaid$());
-  var $$x44 = new $c_T2("Run semantics (diagram)", y$6);
+  var $$x46 = new $c_T2("Run semantics (diagram)", y$6);
   var y$7 = $m_Lcaos_frontend_Configurator$().lts__F1__Lcaos_sos_SOS__F1__F1__I__Lcaos_frontend_widgets_WidgetInfo(new $c_sjsr_AnonFunction1(((e$2$1) => {
     var e$4 = $as_Lateams_syntax_Program$ASystem(e$2$1);
-    var this$109 = $n($m_s_Predef$().s_Predef$__f_Map);
+    var this$113 = $n($m_s_Predef$().s_Predef$__f_Map);
     var elems$4 = $m_sr_ScalaRunTime$().wrapRefArray__AO__sci_ArraySeq(new ($d_T2.getArrayOf().constr)([]));
-    var buffers$3 = this$109.from__sc_IterableOnce__sci_Map(elems$4);
+    var buffers$3 = this$113.from__sc_IterableOnce__sci_Map(elems$4);
     return new $c_Lateams_backend_Semantics$St(e$4, buffers$3)
   })), $m_Lateams_backend_Semantics$(), new $c_sjsr_AnonFunction1(((st) => {
     var st$1 = $as_Lateams_backend_Semantics$St(st);
@@ -22022,153 +22107,160 @@ function $c_Lateams_frontend_CaosConfig$() {
     var _$4$1 = $as_Lateams_syntax_Program$GAct(_$4);
     return $m_Lateams_syntax_Show$().apply__O__T(_$4$1)
   })), 80);
-  var $$x43 = new $c_T2("Build LTS", y$7);
-  var this$118 = $n($m_Lcaos_frontend_Configurator$().viewMerms__F1__Lcaos_frontend_widgets_WidgetInfo(new $c_sjsr_AnonFunction1(((sy$2) => {
+  var $$x45 = new $c_T2("Build LTS", y$7);
+  var this$124 = $n($m_Lcaos_frontend_Configurator$().viewMerms__F1__Lcaos_frontend_widgets_WidgetInfo(new $c_sjsr_AnonFunction1(((sy$2) => {
     var sy$3 = $as_Lateams_syntax_Program$ASystem(sy$2);
-    var this$113 = $n($n(sy$3).Lateams_syntax_Program$ASystem__f_main);
+    var this$117 = $n($n(sy$3).Lateams_syntax_Program$ASystem__f_main);
     $m_sci_List$();
-    var this$115 = $n($m_sci_Nil$().prependedAll__sc_IterableOnce__sci_List(this$113));
+    var this$119 = $n($m_sci_Nil$().prependedAll__sc_IterableOnce__sci_List(this$117));
     var p$1 = new $c_sjsr_AnonFunction1(((x$1$1) => {
       var x$1$2 = $as_T2(x$1$1);
       return ((x$1$2 !== null) && ($as_T($n(x$1$2)._1__O()), $as_Lateams_syntax_Program$Proc($n(x$1$2)._2__O()), true))
     }));
-    return $as_sci_List($ct_sc_IterableOps$WithFilter__sc_IterableOps__F1__(new $c_sc_IterableOps$WithFilter(), this$115, p$1).map__F1__O(new $c_sjsr_AnonFunction1(((x$1$2$1) => {
+    return $as_sci_List($ct_sc_IterableOps$WithFilter__sc_IterableOps__F1__(new $c_sc_IterableOps$WithFilter(), this$119, p$1).map__F1__O(new $c_sjsr_AnonFunction1(((x$1$2$1) => {
       var x$1$3 = $as_T2(x$1$2$1);
       if ((x$1$3 !== null)) {
         var nm$1 = $as_T($n(x$1$3)._1__O());
         var proc$1 = $as_Lateams_syntax_Program$Proc($n(x$1$3)._2__O());
-        var self$18 = ((nm$1 + ":") + $m_Lateams_syntax_Show$().apply__Lateams_syntax_Program$Proc__T(proc$1));
-        var y$8 = $m_Lcaos_sos_SOS$().toMermaid__Lcaos_sos_SOS__O__F1__F1__I__T(new $c_Lateams_frontend_CaosConfig$$anon$1(sy$3), proc$1, new $c_sjsr_AnonFunction1(((x$8) => {
-          $as_Lateams_syntax_Program$Proc(x$8);
-          return ""
+        var self$19 = ((nm$1 + ":") + $m_Lateams_syntax_Show$().apply__Lateams_syntax_Program$Proc__T(proc$1));
+        var y$8 = $m_Lcaos_sos_SOS$().toMermaid__Lcaos_sos_SOS__O__F1__F1__I__T(new $c_Lateams_frontend_CaosConfig$$anon$1(sy$3), proc$1, new $c_sjsr_AnonFunction1(((x$1$2$2) => {
+          var x$1$4 = $as_Lateams_syntax_Program$Proc(x$1$2$2);
+          if ((x$1$4 instanceof $c_Lateams_syntax_Program$Proc$ProcCall)) {
+            var x$1$5 = $as_Lateams_syntax_Program$Proc$ProcCall(x$1$4);
+            var this$122 = $n(x$1$5);
+            var x7 = this$122.Lateams_syntax_Program$Proc$ProcCall__f_p;
+            return x7
+          } else {
+            return ""
+          }
         })), new $c_sjsr_AnonFunction1(((_$5) => {
           var _$5$1 = $as_Lateams_syntax_Program$LAct(_$5);
           return $m_Lateams_syntax_Show$().apply__O__T(_$5$1)
         })), 80);
-        return new $c_T2(self$18, y$8)
+        return new $c_T2(self$19, y$8)
       };
       throw new $c_s_MatchError(x$1$3)
     }))))
   }))));
-  var y$9 = $f_Lcaos_frontend_widgets_WidgetInfo__expand__Lcaos_frontend_widgets_WidgetInfo(this$118);
-  var $$x42 = new $c_T2("Local components", y$9);
+  var y$9 = $f_Lcaos_frontend_widgets_WidgetInfo__expand__Lcaos_frontend_widgets_WidgetInfo(this$124);
+  var $$x44 = new $c_T2("Local components", y$9);
   var y$10 = $m_Lcaos_frontend_Configurator$().view__F1__Lcaos_view_ViewType__Lcaos_frontend_widgets_WidgetInfo(new $c_sjsr_AnonFunction1(((sy$3$1) => {
     var sy$4 = $as_Lateams_syntax_Program$ASystem(sy$3$1);
-    matchResult3$1: {
+    matchResult4$1: {
       var \u03b41$;
-      var $$x40 = $m_Lcaos_sos_SOS$();
-      var $$x39 = $m_Lateams_backend_Semantics$();
-      var this$121 = $n($m_s_Predef$().s_Predef$__f_Map);
+      var $$x42 = $m_Lcaos_sos_SOS$();
+      var $$x41 = $m_Lateams_backend_Semantics$();
+      var this$127 = $n($m_s_Predef$().s_Predef$__f_Map);
       var elems$5 = $m_sr_ScalaRunTime$().wrapRefArray__AO__sci_ArraySeq(new ($d_T2.getArrayOf().constr)([]));
-      var buffers$4 = this$121.from__sc_IterableOnce__sci_Map(elems$5);
-      var x7 = $n($$x40).traverse__Lcaos_sos_SOS__O__I__T3($$x39, new $c_Lateams_backend_Semantics$St(sy$4, buffers$4), 2000);
-      if ((x7 !== null)) {
-        var st$2 = $as_sci_Set($n(x7).T3__f__1);
-        var eds = $uI($n(x7).T3__f__2);
-        var done = $uZ($n(x7).T3__f__3);
+      var buffers$4 = this$127.from__sc_IterableOnce__sci_Map(elems$5);
+      var x11 = $n($$x42).traverse__Lcaos_sos_SOS__O__I__T3($$x41, new $c_Lateams_backend_Semantics$St(sy$4, buffers$4), 2000);
+      if ((x11 !== null)) {
+        var st$2 = $as_sci_Set($n(x11).T3__f__1);
+        var eds = $uI($n(x11).T3__f__2);
+        var done = $uZ($n(x11).T3__f__3);
         var \u03b41$ = new $c_T3(st$2, eds, done);
-        break matchResult3$1
+        break matchResult4$1
       };
-      throw new $c_s_MatchError(x7)
+      throw new $c_s_MatchError(x11)
     };
     var st$2$1 = $as_sci_Set($n(\u03b41$).T3__f__1);
     var eds$2 = $uI($n(\u03b41$).T3__f__2);
     var done$2 = $uZ($n(\u03b41$).T3__f__3);
     return ((!done$2) ? (((("(Stopped after traversing " + $n(st$2$1).size__I()) + " states and ") + eds$2) + " transitions.)") : ((("States: " + $n(st$2$1).size__I()) + "\nEdges: ") + eds$2))
   })), $m_Lcaos_view_Text$());
-  var $$x41 = new $c_T2("Number of states and edges", y$10);
-  var this$135 = $n($m_Lcaos_frontend_Configurator$().view__F1__Lcaos_view_ViewType__Lcaos_frontend_widgets_WidgetInfo(new $c_sjsr_AnonFunction1(((sy$4$1) => {
+  var $$x43 = new $c_T2("Number of states and edges", y$10);
+  var this$141 = $n($m_Lcaos_frontend_Configurator$().view__F1__Lcaos_view_ViewType__Lcaos_frontend_widgets_WidgetInfo(new $c_sjsr_AnonFunction1(((sy$4$1) => {
     var sy$5 = $as_Lateams_syntax_Program$ASystem(sy$4$1);
     var done$1 = new $c_sr_BooleanRef(false);
     $n($m_s_package$().s_package$__f_List);
     var elems$6 = $m_sr_ScalaRunTime$().wrapIntArray__AI__sci_ArraySeq(new $ac_I(new Int32Array([250, 500, 1000, 2000, 4000])));
-    var this$128 = $n($m_sci_Nil$().prependedAll__sc_IterableOnce__sci_List(elems$6));
+    var this$134 = $n($m_sci_Nil$().prependedAll__sc_IterableOnce__sci_List(elems$6));
     var p$2 = new $c_sjsr_AnonFunction1(((max) => {
       $uI(max);
       return (!done$1.sr_BooleanRef__f_elem)
     }));
-    var this$134 = $n($as_sc_IterableOnceOps($ct_sc_IterableOps$WithFilter__sc_IterableOps__F1__(new $c_sc_IterableOps$WithFilter(), this$128, p$2).map__F1__O(new $c_sjsr_AnonFunction1(((max$2) => {
+    var this$140 = $n($as_sc_IterableOnceOps($ct_sc_IterableOps$WithFilter__sc_IterableOps__F1__(new $c_sc_IterableOps$WithFilter(), this$134, p$2).map__F1__O(new $c_sjsr_AnonFunction1(((max$2) => {
       var max$3 = $uI(max$2);
-      matchResult4$1: {
+      matchResult5$1: {
         var \u03b42$;
-        var x11 = $m_Lateams_backend_BufferSizes$().apply__Lateams_syntax_Program$ASystem__I__T3(sy$5, max$3);
-        if ((x11 !== null)) {
-          var maxSizes = $as_sci_Map($n(x11).T3__f__1);
-          var edges = $uI($n(x11).T3__f__2);
-          var done2 = $uZ($n(x11).T3__f__3);
+        var x15 = $m_Lateams_backend_BufferSizes$().apply__Lateams_syntax_Program$ASystem__I__T3(sy$5, max$3);
+        if ((x15 !== null)) {
+          var maxSizes = $as_sci_Map($n(x15).T3__f__1);
+          var edges = $uI($n(x15).T3__f__2);
+          var done2 = $uZ($n(x15).T3__f__3);
           var \u03b42$ = new $c_T3(maxSizes, edges, done2);
-          break matchResult4$1
+          break matchResult5$1
         };
-        throw new $c_s_MatchError(x11)
+        throw new $c_s_MatchError(x15)
       };
       var maxSizes$2 = $as_sci_Map($n(\u03b42$).T3__f__1);
       var edges$2 = $uI($n(\u03b42$).T3__f__2);
       var done2$2 = $uZ($n(\u03b42$).T3__f__3);
       done$1.sr_BooleanRef__f_elem = (done$1.sr_BooleanRef__f_elem || done2$2);
-      var this$130 = $n(maxSizes$2);
-      var this$131 = new $c_sc_MapOps$$anon$1(this$130);
+      var this$136 = $n(maxSizes$2);
+      var this$137 = new $c_sc_MapOps$$anon$1(this$136);
       var ord = $m_s_math_Ordering$Int$();
-      var this$132 = $n($f_sc_IterableOnceOps__maxOption__s_math_Ordering__s_Option(this$131, ord));
+      var this$138 = $n($f_sc_IterableOnceOps__maxOption__s_math_Ordering__s_Option(this$137, ord));
       var default$1 = new $c_sjsr_AnonFunction0((() => 0));
-      var $$x38 = (this$132.isEmpty__Z() ? default$1.apply__O() : this$132.get__O());
+      var $$x40 = (this$138.isEmpty__Z() ? default$1.apply__O() : this$138.get__O());
       if ($n(maxSizes$2).isEmpty__Z()) {
-        var $$x37 = "No buffers found."
+        var $$x39 = "No buffers found."
       } else {
-        var this$133 = $n($as_sc_IterableOnceOps($n(maxSizes$2).map__F1__O(new $c_sjsr_AnonFunction1(((b) => {
+        var this$139 = $n($as_sc_IterableOnceOps($n(maxSizes$2).map__F1__O(new $c_sjsr_AnonFunction1(((b) => {
           var b$1 = $as_T2(b);
           return ((("- Buffer " + $m_Lateams_syntax_Show$().apply__Lateams_backend_Semantics$Loc__T($as_Lateams_backend_Semantics$Loc($n(b$1)._1__O()))) + ": max size ") + $n(b$1)._2__O())
         })))));
-        var $$x37 = $f_sc_IterableOnceOps__mkString__T__T__T__T(this$133, "", "\n", "")
+        var $$x39 = $f_sc_IterableOnceOps__mkString__T__T__T__T(this$139, "", "\n", "")
       };
-      return ((((((("== Traversed " + edges$2) + " edges (max: ") + $$x38) + "; ") + (done2$2 ? "done" : "still more to go")) + ") ==\n") + $$x37)
+      return ((((((("== Traversed " + edges$2) + " edges (max: ") + $$x40) + "; ") + (done2$2 ? "done" : "still more to go")) + ") ==\n") + $$x39)
     })))));
-    return $f_sc_IterableOnceOps__mkString__T__T__T__T(this$134, "", "\n", "")
+    return $f_sc_IterableOnceOps__mkString__T__T__T__T(this$140, "", "\n", "")
   })), $m_Lcaos_view_Text$()));
-  var y$11 = $f_Lcaos_frontend_widgets_WidgetInfo__hide__Lcaos_frontend_widgets_WidgetInfo(this$135);
-  var elems$7 = $n($$x53).wrapRefArray__AO__sci_ArraySeq(new ($d_T2.getArrayOf().constr)([$$x52, $$x51, $$x50, $$x49, $$x47, $$x45, $$x44, $$x43, $$x42, $$x41, new $c_T2("Maximum buffers' sizes", y$11)]));
+  var y$11 = $f_Lcaos_frontend_widgets_WidgetInfo__hide__Lcaos_frontend_widgets_WidgetInfo(this$141);
+  var elems$7 = $n($$x55).wrapRefArray__AO__sci_ArraySeq(new ($d_T2.getArrayOf().constr)([$$x54, $$x53, $$x52, $$x51, $$x49, $$x47, $$x46, $$x45, $$x44, $$x43, new $c_T2("Maximum buffers' sizes", y$11)]));
   this.Lateams_frontend_CaosConfig$__f_widgets = $m_sci_Nil$().prependedAll__sc_IterableOnce__sci_List(elems$7);
-  var $$x59 = $m_Lcaos_frontend_Configurator$();
-  var this$139 = $n($m_s_Predef$().s_Predef$__f_Set);
+  var $$x61 = $m_Lcaos_frontend_Configurator$();
+  var this$145 = $n($m_s_Predef$().s_Predef$__f_Set);
   var elems$8 = $m_sr_ScalaRunTime$().wrapRefArray__AO__sci_ArraySeq(new ($d_T.getArrayOf().constr)(["Well-behaved?"]));
-  var y$12 = this$139.from__sc_IterableOnce__sci_Set(elems$8);
-  var self$19 = new $c_T2("Well-behaved", y$12);
-  var $$x58 = $n($$x59).toToggle3__T2__Lcaos_frontend_Configurator$Toggle(new $c_T2(self$19, false));
-  var this$144 = $n($m_s_Predef$().s_Predef$__f_Set);
+  var y$12 = this$145.from__sc_IterableOnce__sci_Set(elems$8);
+  var self$20 = new $c_T2("Well-behaved", y$12);
+  var $$x60 = $n($$x61).toToggle3__T2__Lcaos_frontend_Configurator$Toggle(new $c_T2(self$20, false));
+  var this$150 = $n($m_s_Predef$().s_Predef$__f_Set);
   var elems$9 = $m_sr_ScalaRunTime$().wrapRefArray__AO__sci_ArraySeq(new ($d_T.getArrayOf().constr)(["Well-behaved? (without responsiveness/receptiveness)"]));
-  var y$13 = this$144.from__sc_IterableOnce__sci_Set(elems$9);
+  var y$13 = this$150.from__sc_IterableOnce__sci_Set(elems$9);
   var t = new $c_T2("Well-behaved (simpler)", y$13);
   var name = $as_T(t.T2__f__1);
   var trgs = $as_sci_Set(t.T2__f__2);
-  var $$x57 = new $c_Lcaos_frontend_Configurator$Toggle(name, trgs, true, false, "");
-  var $$x56 = $m_Lcaos_frontend_Configurator$();
-  var this$149 = $n($m_s_Predef$().s_Predef$__f_Set);
+  var $$x59 = new $c_Lcaos_frontend_Configurator$Toggle(name, trgs, true, false, "");
+  var $$x58 = $m_Lcaos_frontend_Configurator$();
+  var this$155 = $n($m_s_Predef$().s_Predef$__f_Set);
   var elems$10 = $m_sr_ScalaRunTime$().wrapRefArray__AO__sci_ArraySeq(new ($d_T.getArrayOf().constr)(["2PC async", "2PC sync", "hide"]));
-  var y$14 = this$149.from__sc_IterableOnce__sci_Set(elems$10);
-  var self$20 = new $c_T2("hide", y$14);
-  var $$x55 = $n($$x56).toToggle3__T2__Lcaos_frontend_Configurator$Toggle(new $c_T2(self$20, false));
-  var $$x54 = $m_Lcaos_frontend_Configurator$();
-  var this$154 = $n($m_s_Predef$().s_Predef$__f_Set);
+  var y$14 = this$155.from__sc_IterableOnce__sci_Set(elems$10);
+  var self$21 = new $c_T2("hide", y$14);
+  var $$x57 = $n($$x58).toToggle3__T2__Lcaos_frontend_Configurator$Toggle(new $c_T2(self$21, false));
+  var $$x56 = $m_Lcaos_frontend_Configurator$();
+  var this$160 = $n($m_s_Predef$().s_Predef$__f_Set);
   var elems$11 = $m_sr_ScalaRunTime$().wrapRefArray__AO__sci_ArraySeq(new ($d_T.getArrayOf().constr)(["Maximum buffers' sizes", "Architectural view (WiP)", "priority-queue", "race-protocol-log", "race-protocol", "View pretty data", "By corinne"]));
-  var y$15 = this$154.from__sc_IterableOnce__sci_Set(elems$11);
-  var self$21 = new $c_T2("More...", y$15);
-  this.Lateams_frontend_CaosConfig$__f_toggles = new $c_sci_$colon$colon($$x58, new $c_sci_$colon$colon($$x57, new $c_sci_$colon$colon($$x55, new $c_sci_$colon$colon($n($$x54).toToggle3__T2__Lcaos_frontend_Configurator$Toggle(new $c_T2(self$21, false)), $m_sci_Nil$()))));
+  var y$15 = this$160.from__sc_IterableOnce__sci_Set(elems$11);
+  var self$22 = new $c_T2("More...", y$15);
+  this.Lateams_frontend_CaosConfig$__f_toggles = new $c_sci_$colon$colon($$x60, new $c_sci_$colon$colon($$x59, new $c_sci_$colon$colon($$x57, new $c_sci_$colon$colon($n($$x56).toToggle3__T2__Lcaos_frontend_Configurator$Toggle(new $c_T2(self$22, false)), $m_sci_Nil$()))));
   this.Lateams_frontend_CaosConfig$__f_footer = ($m_sc_StringOps$(), $m_sc_StringOps$().stripMargin$extension__T__C__T("Animator of Asynchronous Team Automata, using the\n      | CAOS libraries, as a companion to an <a target=\"_blank\" href=\"https://jose.proenca.org/publication/fm-ateam-2026/\">FM 2026 paper</a>. Source code available online:\n      | <a target=\"_blank\" href=\"https://github.com/FM-DCC/a-team\">\n      | https://github.com/FM-DCC/a-team</a>.", 124));
   $m_sc_StringOps$();
   var sosHelp = $m_sc_StringOps$().stripMargin$extension__T__C__T("The rules for a program \u27e8\u03b3;\u03c3;\u03c1\u27e9 are presented below, where\n      |  \u03b3 maps the actions to their synchronisation types,\n      |  \u03c3 maps process names to their definitionsm, and\n      |  \u03c1 maps agent names to their processes.\n      |\n      |    <img src=\"img/sync.jpg\" style=\"width: 100%;\" alt=\"Rules for synchronnous communication\"/>\n      |    <img src=\"img/send.jpg\" style=\"width: 100%;\" alt=\"Rules for asynchronnous sending actions\"/>\n      |    <img src=\"img/rcv.jpg\" style=\"width: 100%;\" alt=\"Rules for asynchronnous receiving actions\"/>.\n      |", 124);
-  var $$x64 = $m_Lcaos_frontend_Configurator$();
-  var self$22 = this.Lateams_frontend_CaosConfig$__f_languageName;
-  var self$23 = new $c_T2(self$22, "More information on the syntax of A-Team");
-  var $$x63 = new $c_T2(self$23, "A program in A-Team consists of <ul><li> [acts] a set of action declarations with their associated synchronisation types,</li><li> [proc] a set of process definitions, and</li><li> [init] a set of processes in parallel.</li></ul>The grammar for processes is given by:\n<pre>P := K |0 |\u03b1.P |P + P\n\u03b1:= a! |a? |a!n |a?n</pre>\n Possible syncronisation types are \"sync\", \"fifo\", or \"unsorted\", and can also have a bound on the numberof receiving and sending agents, and a location type for the buffers (@snd, @rcv, @snd-rcv, or @global).");
-  var self$24 = new $c_T2("Well-behaved?", "More information on the well-behavedness rules");
+  var $$x66 = $m_Lcaos_frontend_Configurator$();
+  var self$23 = this.Lateams_frontend_CaosConfig$__f_languageName;
+  var self$24 = new $c_T2(self$23, "More information on the syntax of A-Team");
+  var $$x65 = new $c_T2(self$24, "A program in A-Team consists of <ul><li> [acts] a set of action declarations with their associated synchronisation types,</li><li> [proc] a set of process definitions, and</li><li> [init] a set of processes in parallel.</li></ul>The grammar for processes is given by:\n<pre>P := K |0 |\u03b1.P |P + P\n\u03b1:= a! |a? |a!n |a?n</pre>\n Possible syncronisation types are \"sync\", \"fifo\", or \"unsorted\", and can also have a bound on the numberof receiving and sending agents, and a location type for the buffers (@snd, @rcv, @snd-rcv, or @global).");
+  var self$25 = new $c_T2("Well-behaved?", "More information on the well-behavedness rules");
   $m_sc_StringOps$();
   var y$16 = $m_sc_StringOps$().stripMargin$extension__T__C__T("These rules traverse the full state-space while checking for properties that may be undesriable, such as:\n        |<ul>\n        |  <li>Receptiveness and Responsiveness</li>\n        |  <li>Absence of orphan messages</li>\n        |  <li>Absence of infinite buffers</li>\n        |  <li>Absence of deadlocks</li>\n        |</ul>\n        |", 124);
-  var $$x62 = new $c_T2(self$24, y$16);
-  var self$25 = new $c_T2("Run semantics", "More information on the semantic rules");
-  var $$x61 = new $c_T2(self$25, sosHelp);
-  var self$26 = new $c_T2("Build LTS", "More information on the semantic rules");
-  var $$x60 = new $c_T2(self$26, sosHelp);
-  var self$27 = new $c_T2("Local components", "More information on the behaviour of processes");
-  this.Lateams_frontend_CaosConfig$__f_documentation = $n($$x64).toDocumentation__sci_List__Lcaos_frontend_Documentation(new $c_sci_$colon$colon($$x63, new $c_sci_$colon$colon($$x62, new $c_sci_$colon$colon($$x61, new $c_sci_$colon$colon($$x60, new $c_sci_$colon$colon(new $c_T2(self$27, "The operational rules for processes are given by traditional CCS, presented below.\n\n<img src=\"img/ccs.jpg\" style=\"width: 100%;\" alt=\"Rules for CCS processes\"/>"), $m_sci_Nil$()))))))
+  var $$x64 = new $c_T2(self$25, y$16);
+  var self$26 = new $c_T2("Run semantics", "More information on the semantic rules");
+  var $$x63 = new $c_T2(self$26, sosHelp);
+  var self$27 = new $c_T2("Build LTS", "More information on the semantic rules");
+  var $$x62 = new $c_T2(self$27, sosHelp);
+  var self$28 = new $c_T2("Local components", "More information on the behaviour of processes");
+  this.Lateams_frontend_CaosConfig$__f_documentation = $n($$x66).toDocumentation__sci_List__Lcaos_frontend_Documentation(new $c_sci_$colon$colon($$x65, new $c_sci_$colon$colon($$x64, new $c_sci_$colon$colon($$x63, new $c_sci_$colon$colon($$x62, new $c_sci_$colon$colon(new $c_T2(self$28, "The operational rules for processes are given by traditional CCS, presented below.\n\n<img src=\"img/ccs.jpg\" style=\"width: 100%;\" alt=\"Rules for CCS processes\"/>"), $m_sci_Nil$()))))))
 }
 $c_Lateams_frontend_CaosConfig$.prototype = new $h_O();
 $c_Lateams_frontend_CaosConfig$.prototype.constructor = $c_Lateams_frontend_CaosConfig$;
@@ -26608,6 +26700,9 @@ function $h_sci_List$$anon$1() {
   /*<skip>*/
 }
 $h_sci_List$$anon$1.prototype = $c_sci_List$$anon$1.prototype;
+$c_sci_List$$anon$1.prototype.apply$mcZI$sp__I__Z = (function(v1) {
+  return $uZ(this)
+});
 $c_sci_List$$anon$1.prototype.andThen__F1__F1 = (function(g) {
   return $f_F1__andThen__F1__F1(this, g)
 });
@@ -27286,6 +27381,9 @@ function $h_sr_AbstractFunction1() {
   /*<skip>*/
 }
 $h_sr_AbstractFunction1.prototype = $c_sr_AbstractFunction1.prototype;
+$c_sr_AbstractFunction1.prototype.apply$mcZI$sp__I__Z = (function(v1) {
+  return $uZ(this.apply__O__O(v1))
+});
 $c_sr_AbstractFunction1.prototype.andThen__F1__F1 = (function(g) {
   return $f_F1__andThen__F1__F1(this, g)
 });
@@ -29638,6 +29736,9 @@ function $h_s_$less$colon$less() {
   /*<skip>*/
 }
 $h_s_$less$colon$less.prototype = $c_s_$less$colon$less.prototype;
+$c_s_$less$colon$less.prototype.apply$mcZI$sp__I__Z = (function(v1) {
+  return $uZ(v1)
+});
 /** @constructor */
 function $c_s_Predef$() {
   this.s_Predef$__f_Map = null;
@@ -32903,6 +33004,10 @@ $c_sr_AbstractPartialFunction.prototype.apply__O__O = (function(x) {
   var default$1 = $m_s_PartialFunction$().s_PartialFunction$__f_empty_pf;
   return this.applyOrElse__jl_Throwable__F1__O($as_jl_Throwable(x), default$1)
 });
+$c_sr_AbstractPartialFunction.prototype.apply$mcZI$sp__I__Z = (function(x) {
+  var default$1 = $m_s_PartialFunction$().s_PartialFunction$__f_empty_pf;
+  return $uZ(this.applyOrElse__jl_Throwable__F1__O($as_jl_Throwable(x), default$1))
+});
 $c_sr_AbstractPartialFunction.prototype.andThen__F1__F1 = (function(g) {
   return $f_s_PartialFunction__andThen__F1__s_PartialFunction(this, g)
 });
@@ -34347,9 +34452,6 @@ $c_Lcats_data_Chain$ChainIterator.prototype.foldLeft__O__F2__O = (function(z, op
 $c_Lcats_data_Chain$ChainIterator.prototype.reduceLeft__F2__O = (function(op) {
   return $f_sc_IterableOnceOps__reduceLeft__F2__O(this, op)
 });
-$c_Lcats_data_Chain$ChainIterator.prototype.size__I = (function() {
-  return $f_sc_IterableOnceOps__size__I(this)
-});
 $c_Lcats_data_Chain$ChainIterator.prototype.copyToArray__O__I__I__I = (function(xs, start, len) {
   return $f_sc_IterableOnceOps__copyToArray__O__I__I__I(this, xs, start, len)
 });
@@ -34368,9 +34470,6 @@ $c_Lcats_data_Chain$ChainIterator.prototype.toSeq__sci_Seq = (function() {
 });
 $c_Lcats_data_Chain$ChainIterator.prototype.iterator__sc_Iterator = (function() {
   return this
-});
-$c_Lcats_data_Chain$ChainIterator.prototype.isEmpty__Z = (function() {
-  return (!this.hasNext__Z())
 });
 $c_Lcats_data_Chain$ChainIterator.prototype.concat__F0__sc_Iterator = (function(xs) {
   return $f_sc_Iterator__concat__F0__sc_Iterator(this, xs)
@@ -34753,9 +34852,6 @@ $c_Lcats_parse_LocationMap$$anon$1.prototype.foldLeft__O__F2__O = (function(z, o
 $c_Lcats_parse_LocationMap$$anon$1.prototype.reduceLeft__F2__O = (function(op) {
   return $f_sc_IterableOnceOps__reduceLeft__F2__O(this, op)
 });
-$c_Lcats_parse_LocationMap$$anon$1.prototype.size__I = (function() {
-  return $f_sc_IterableOnceOps__size__I(this)
-});
 $c_Lcats_parse_LocationMap$$anon$1.prototype.copyToArray__O__I__I__I = (function(xs, start, len) {
   return $f_sc_IterableOnceOps__copyToArray__O__I__I__I(this, xs, start, len)
 });
@@ -34774,9 +34870,6 @@ $c_Lcats_parse_LocationMap$$anon$1.prototype.toSeq__sci_Seq = (function() {
 });
 $c_Lcats_parse_LocationMap$$anon$1.prototype.iterator__sc_Iterator = (function() {
   return this
-});
-$c_Lcats_parse_LocationMap$$anon$1.prototype.isEmpty__Z = (function() {
-  return (!this.hasNext__Z())
 });
 $c_Lcats_parse_LocationMap$$anon$1.prototype.concat__F0__sc_Iterator = (function(xs) {
   return $f_sc_Iterator__concat__F0__sc_Iterator(this, xs)
@@ -36699,6 +36792,9 @@ $h_s_PartialFunction$$anon$1.prototype = $c_s_PartialFunction$$anon$1.prototype;
 $c_s_PartialFunction$$anon$1.prototype.applyOrElse__O__F1__O = (function(x, default$1) {
   return $f_s_PartialFunction__applyOrElse__O__F1__O(this, x, default$1)
 });
+$c_s_PartialFunction$$anon$1.prototype.apply$mcZI$sp__I__Z = (function(v1) {
+  this.apply__O__E(v1)
+});
 $c_s_PartialFunction$$anon$1.prototype.toString__T = (function() {
   return "<function1>"
 });
@@ -36738,6 +36834,9 @@ function $h_s_PartialFunction$AndThen() {
   /*<skip>*/
 }
 $h_s_PartialFunction$AndThen.prototype = $c_s_PartialFunction$AndThen.prototype;
+$c_s_PartialFunction$AndThen.prototype.apply$mcZI$sp__I__Z = (function(v1) {
+  return $uZ(this.apply__O__O(v1))
+});
 $c_s_PartialFunction$AndThen.prototype.toString__T = (function() {
   return "<function1>"
 });
@@ -36778,6 +36877,9 @@ function $h_s_PartialFunction$Combined() {
   /*<skip>*/
 }
 $h_s_PartialFunction$Combined.prototype = $c_s_PartialFunction$Combined.prototype;
+$c_s_PartialFunction$Combined.prototype.apply$mcZI$sp__I__Z = (function(v1) {
+  return $uZ(this.apply__O__O(v1))
+});
 $c_s_PartialFunction$Combined.prototype.toString__T = (function() {
   return "<function1>"
 });
@@ -36819,9 +36921,6 @@ $h_sc_AbstractIterator.prototype = $c_sc_AbstractIterator.prototype;
 $c_sc_AbstractIterator.prototype.iterator__sc_Iterator = (function() {
   return this
 });
-$c_sc_AbstractIterator.prototype.isEmpty__Z = (function() {
-  return (!this.hasNext__Z())
-});
 $c_sc_AbstractIterator.prototype.concat__F0__sc_Iterator = (function(xs) {
   return $f_sc_Iterator__concat__F0__sc_Iterator(this, xs)
 });
@@ -36842,9 +36941,6 @@ $c_sc_AbstractIterator.prototype.foldLeft__O__F2__O = (function(z, op) {
 });
 $c_sc_AbstractIterator.prototype.reduceLeft__F2__O = (function(op) {
   return $f_sc_IterableOnceOps__reduceLeft__F2__O(this, op)
-});
-$c_sc_AbstractIterator.prototype.size__I = (function() {
-  return $f_sc_IterableOnceOps__size__I(this)
 });
 $c_sc_AbstractIterator.prototype.copyToArray__O__I__I__I = (function(xs, start, len) {
   return $f_sc_IterableOnceOps__copyToArray__O__I__I__I(this, xs, start, len)
@@ -37284,6 +37380,11 @@ function $h_sci_HashMap$accum$1() {
   /*<skip>*/
 }
 $h_sci_HashMap$accum$1.prototype = $c_sci_HashMap$accum$1.prototype;
+$c_sci_HashMap$accum$1.prototype.apply$mcZI$sp__I__Z = (function(v1) {
+  var kv = $as_T2(v1);
+  this.apply__O__O__V($n(kv)._1__O(), $n(kv)._2__O());
+  return $uZ((void 0))
+});
 $c_sci_HashMap$accum$1.prototype.andThen__F1__F1 = (function(g) {
   return $f_F1__andThen__F1__F1(this, g)
 });
@@ -37523,6 +37624,9 @@ function $h_sci_TreeMap$Adder() {
   /*<skip>*/
 }
 $h_sci_TreeMap$Adder.prototype = $c_sci_TreeMap$Adder.prototype;
+$c_sci_TreeMap$Adder.prototype.apply$mcZI$sp__I__Z = (function(v1) {
+  return $uZ((this.apply__T2__V($as_T2(v1)), (void 0)))
+});
 $c_sci_TreeMap$Adder.prototype.andThen__F1__F1 = (function(g) {
   return $f_F1__andThen__F1__F1(this, g)
 });
@@ -39413,6 +39517,9 @@ $c_Lcats_data_AndThen.prototype.toString__T = (function() {
 $c_Lcats_data_AndThen.prototype.andThen__F1__F1 = (function(g) {
   return this.andThen__F1__Lcats_data_AndThen(g)
 });
+$c_Lcats_data_AndThen.prototype.apply$mcZI$sp__I__Z = (function(v1) {
+  return $uZ($ps_Lcats_data_AndThen__loop$1__Lcats_data_AndThen__O__O(this, v1))
+});
 function $as_Lcats_data_AndThen(obj) {
   return (((obj instanceof $c_Lcats_data_AndThen) || (obj === null)) ? obj : $throwClassCastException(obj, "cats.data.AndThen"))
 }
@@ -41082,6 +41189,9 @@ $c_Lcats_parse_Parser$Impl$ConstFn.prototype.andThen__F1__Lcats_parse_Parser$Imp
 });
 $c_Lcats_parse_Parser$Impl$ConstFn.prototype.andThen__F1__F1 = (function(g) {
   return this.andThen__F1__Lcats_parse_Parser$Impl$ConstFn(g)
+});
+$c_Lcats_parse_Parser$Impl$ConstFn.prototype.apply$mcZI$sp__I__Z = (function(v1) {
+  return $uZ(this.Lcats_parse_Parser$Impl$ConstFn__f_result)
 });
 function $as_Lcats_parse_Parser$Impl$ConstFn(obj) {
   return (((obj instanceof $c_Lcats_parse_Parser$Impl$ConstFn) || (obj === null)) ? obj : $throwClassCastException(obj, "cats.parse.Parser$Impl$ConstFn"))
@@ -51649,9 +51759,6 @@ $c_sc_AbstractIterable.prototype.reduceLeft__F2__O = (function(op) {
 $c_sc_AbstractIterable.prototype.isEmpty__Z = (function() {
   return $f_sc_IterableOnceOps__isEmpty__Z(this)
 });
-$c_sc_AbstractIterable.prototype.size__I = (function() {
-  return $f_sc_IterableOnceOps__size__I(this)
-});
 $c_sc_AbstractIterable.prototype.copyToArray__O__I__I__I = (function(xs, start, len) {
   return $f_sc_IterableOnceOps__copyToArray__O__I__I__I(this, xs, start, len)
 });
@@ -54485,9 +54592,6 @@ $c_sc_Iterable$$anon$1.prototype.iterator__sc_Iterator = (function() {
 });
 $c_sc_Iterable$$anon$1.prototype.knownSize__I = (function() {
   return 1
-});
-$c_sc_Iterable$$anon$1.prototype.head__O = (function() {
-  return this.sc_Iterable$$anon$1__f_a$1
 });
 $c_sc_Iterable$$anon$1.prototype.headOption__s_Some = (function() {
   return new $c_s_Some(this.sc_Iterable$$anon$1__f_a$1)
@@ -58643,9 +58747,6 @@ $c_sc_SeqView$Sorted.prototype.newSpecificBuilder__scm_Builder = (function() {
 $c_sc_SeqView$Sorted.prototype.concat__sc_IterableOnce__O = (function(suffix) {
   return $f_sc_IterableOps__concat__sc_IterableOnce__O(this, suffix)
 });
-$c_sc_SeqView$Sorted.prototype.size__I = (function() {
-  return this.sc_SeqView$Sorted__f_scala$collection$SeqView$Sorted$$len
-});
 $c_sc_SeqView$Sorted.prototype.distinctBy__F1__O = (function(f) {
   return $f_sc_SeqOps__distinctBy__F1__O(this, f)
 });
@@ -58811,9 +58912,6 @@ $c_sc_SeqView$Sorted$ReverseSorted.prototype.newSpecificBuilder__scm_Builder = (
 });
 $c_sc_SeqView$Sorted$ReverseSorted.prototype.concat__sc_IterableOnce__O = (function(suffix) {
   return $f_sc_IterableOps__concat__sc_IterableOnce__O(this, suffix)
-});
-$c_sc_SeqView$Sorted$ReverseSorted.prototype.size__I = (function() {
-  return $n(this.sc_SeqView$Sorted$ReverseSorted__f_$outer).sc_SeqView$Sorted__f_scala$collection$SeqView$Sorted$$len
 });
 $c_sc_SeqView$Sorted$ReverseSorted.prototype.distinctBy__F1__O = (function(f) {
   return $f_sc_SeqOps__distinctBy__F1__O(this, f)
@@ -59781,8 +59879,14 @@ $c_sc_AbstractSet.prototype.toString__T = (function() {
 $c_sc_AbstractSet.prototype.subsetOf__sc_Set__Z = (function(that) {
   return this.forall__F1__Z(that)
 });
+$c_sc_AbstractSet.prototype.intersect__sc_Set__sc_SetOps = (function(that) {
+  return $as_sc_SetOps(this.filter__F1__O(that))
+});
 $c_sc_AbstractSet.prototype.concat__sc_IterableOnce__sc_SetOps = (function(that) {
   return $f_sc_SetOps__concat__sc_IterableOnce__sc_SetOps(this, that)
+});
+$c_sc_AbstractSet.prototype.apply$mcZI$sp__I__Z = (function(v1) {
+  return this.contains__O__Z(v1)
 });
 $c_sc_AbstractSet.prototype.andThen__F1__F1 = (function(g) {
   return $f_F1__andThen__F1__F1(this, g)
@@ -60030,6 +60134,9 @@ $c_sc_AbstractSeq.prototype.sameElements__sc_IterableOnce__Z = (function(that) {
 $c_sc_AbstractSeq.prototype.applyOrElse__O__F1__O = (function(x, default$1) {
   return $f_s_PartialFunction__applyOrElse__O__F1__O(this, x, default$1)
 });
+$c_sc_AbstractSeq.prototype.apply$mcZI$sp__I__Z = (function(v1) {
+  return $uZ(this.apply__O__O(v1))
+});
 $c_sc_AbstractSeq.prototype.andThen__F1__F1 = (function(g) {
   return $f_s_PartialFunction__andThen__F1__s_PartialFunction(this, g)
 });
@@ -60058,9 +60165,6 @@ $c_sc_AbstractSeqView.prototype.stringPrefix__T = (function() {
 });
 $c_sc_AbstractSeqView.prototype.concat__sc_IterableOnce__O = (function(suffix) {
   return $f_sc_IterableOps__concat__sc_IterableOnce__O(this, suffix)
-});
-$c_sc_AbstractSeqView.prototype.size__I = (function() {
-  return this.length__I()
 });
 $c_sc_AbstractSeqView.prototype.distinctBy__F1__O = (function(f) {
   return $f_sc_SeqOps__distinctBy__F1__O(this, f)
@@ -60281,6 +60385,9 @@ $c_sc_AbstractMap.prototype.$plus$plus__sc_IterableOnce__sc_IterableOps = (funct
 $c_sc_AbstractMap.prototype.addString__scm_StringBuilder__T__T__T__scm_StringBuilder = (function(sb, start, sep, end) {
   return $f_sc_MapOps__addString__scm_StringBuilder__T__T__T__scm_StringBuilder(this, sb, start, sep, end)
 });
+$c_sc_AbstractMap.prototype.apply$mcZI$sp__I__Z = (function(v1) {
+  return $uZ(this.apply__O__O(v1))
+});
 $c_sc_AbstractMap.prototype.andThen__F1__F1 = (function(g) {
   return $f_s_PartialFunction__andThen__F1__s_PartialFunction(this, g)
 });
@@ -60324,9 +60431,6 @@ $c_sc_SeqView$DropRight.prototype.stringPrefix__T = (function() {
 });
 $c_sc_SeqView$DropRight.prototype.concat__sc_IterableOnce__O = (function(suffix) {
   return $f_sc_IterableOps__concat__sc_IterableOnce__O(this, suffix)
-});
-$c_sc_SeqView$DropRight.prototype.size__I = (function() {
-  return this.sc_SeqView$DropRight__f_len
 });
 $c_sc_SeqView$DropRight.prototype.distinctBy__F1__O = (function(f) {
   return $f_sc_SeqOps__distinctBy__F1__O(this, f)
@@ -60459,9 +60563,6 @@ $c_sc_SeqView$Map.prototype.stringPrefix__T = (function() {
 $c_sc_SeqView$Map.prototype.concat__sc_IterableOnce__O = (function(suffix) {
   return $f_sc_IterableOps__concat__sc_IterableOnce__O(this, suffix)
 });
-$c_sc_SeqView$Map.prototype.size__I = (function() {
-  return this.length__I()
-});
 $c_sc_SeqView$Map.prototype.distinctBy__F1__O = (function(f) {
   return $f_sc_SeqOps__distinctBy__F1__O(this, f)
 });
@@ -60534,9 +60635,6 @@ function $h_sc_SeqView$Prepended() {
 $h_sc_SeqView$Prepended.prototype = $c_sc_SeqView$Prepended.prototype;
 $c_sc_SeqView$Prepended.prototype.concat__sc_IterableOnce__O = (function(suffix) {
   return $f_sc_IterableOps__concat__sc_IterableOnce__O(this, suffix)
-});
-$c_sc_SeqView$Prepended.prototype.size__I = (function() {
-  return this.length__I()
 });
 $c_sc_SeqView$Prepended.prototype.distinctBy__F1__O = (function(f) {
   return $f_sc_SeqOps__distinctBy__F1__O(this, f)
@@ -61840,6 +61938,9 @@ $c_sci_Set$EmptySet$.prototype.excl__O__sci_SetOps = (function(elem) {
 });
 $c_sci_Set$EmptySet$.prototype.incl__O__sci_SetOps = (function(elem) {
   return new $c_sci_Set$Set1(elem)
+});
+$c_sci_Set$EmptySet$.prototype.intersect__sc_Set__sc_SetOps = (function(that) {
+  return this
 });
 $c_sci_Set$EmptySet$.prototype.filter__F1__O = (function(pred) {
   return this
@@ -64180,6 +64281,9 @@ $c_sci_HashSet.prototype.filterImpl__F1__Z__sci_HashSet = (function(pred, isFlip
 $c_sci_HashSet.prototype.dropRight__I__O = (function(n) {
   return $as_sci_HashSet($f_sc_StrictOptimizedIterableOps__dropRight__I__O(this, n))
 });
+$c_sci_HashSet.prototype.intersect__sc_Set__sc_SetOps = (function(that) {
+  return this.filterImpl__F1__Z__sci_HashSet(that, false)
+});
 $c_sci_HashSet.prototype.concat__sc_IterableOnce__sc_SetOps = (function(that) {
   return this.concat__sc_IterableOnce__sci_HashSet(that)
 });
@@ -65235,6 +65339,9 @@ $c_sjsr_WrappedVarArgs.prototype.isEmpty__Z = (function() {
 $c_sjsr_WrappedVarArgs.prototype.applyOrElse__O__F1__O = (function(x, default$1) {
   return $f_s_PartialFunction__applyOrElse__O__F1__O(this, x, default$1)
 });
+$c_sjsr_WrappedVarArgs.prototype.apply$mcZI$sp__I__Z = (function(v1) {
+  return $uZ(this.apply__I__O(v1))
+});
 $c_sjsr_WrappedVarArgs.prototype.newSpecificBuilder__scm_Builder = (function() {
   return $m_sjsr_WrappedVarArgs$().newBuilder__scm_Builder()
 });
@@ -65848,6 +65955,9 @@ $c_scm_HashSet.prototype.flatMap__F1__O = (function(f) {
 });
 $c_scm_HashSet.prototype.flatten__F1__O = (function(toIterableOnce) {
   return $f_sc_StrictOptimizedIterableOps__flatten__F1__O(this, toIterableOnce)
+});
+$c_scm_HashSet.prototype.filter__F1__O = (function(pred) {
+  return $f_sc_StrictOptimizedIterableOps__filterImpl__F1__Z__O(this, pred, false)
 });
 $c_scm_HashSet.prototype.dropRight__I__O = (function(n) {
   return $f_sc_StrictOptimizedIterableOps__dropRight__I__O(this, n)
@@ -70625,6 +70735,17 @@ $c_sci_TreeSet.prototype.concat__sc_IterableOnce__sci_TreeSet = (function(that) 
   };
   return $p_sci_TreeSet__newSetOrSelf__sci_RedBlackTree$Tree__sci_TreeSet(this, t$2)
 });
+$c_sci_TreeSet.prototype.intersect__sc_Set__sci_TreeSet = (function(that) {
+  if ((that instanceof $c_sci_TreeSet)) {
+    var x2 = $as_sci_TreeSet(that);
+    var x = this.sci_TreeSet__f_ordering;
+    var x$2 = $n(x2).sci_TreeSet__f_ordering;
+    if (((x === null) ? (x$2 === null) : $n(x).equals__O__Z(x$2))) {
+      return $p_sci_TreeSet__newSetOrSelf__sci_RedBlackTree$Tree__sci_TreeSet(this, $m_sci_RedBlackTree$().intersect__sci_RedBlackTree$Tree__sci_RedBlackTree$Tree__s_math_Ordering__sci_RedBlackTree$Tree(this.sci_TreeSet__f_tree, $n(x2).sci_TreeSet__f_tree, this.sci_TreeSet__f_ordering))
+    }
+  };
+  return this.filter__F1__sci_TreeSet(that)
+});
 $c_sci_TreeSet.prototype.filter__F1__sci_TreeSet = (function(f) {
   return $p_sci_TreeSet__newSetOrSelf__sci_RedBlackTree$Tree__sci_TreeSet(this, $m_sci_RedBlackTree$().filterEntries__sci_RedBlackTree$Tree__F2__sci_RedBlackTree$Tree(this.sci_TreeSet__f_tree, new $c_sjsr_AnonFunction2(((k$2, x$13$2) => $uZ($n(f).apply__O__O(k$2))))))
 });
@@ -70666,6 +70787,9 @@ $c_sci_TreeSet.prototype.fromSpecific__sc_IterableOnce__sc_IterableOps = (functi
 });
 $c_sci_TreeSet.prototype.filter__F1__O = (function(pred) {
   return this.filter__F1__sci_TreeSet(pred)
+});
+$c_sci_TreeSet.prototype.intersect__sc_Set__sc_SetOps = (function(that) {
+  return this.intersect__sc_Set__sci_TreeSet(that)
 });
 $c_sci_TreeSet.prototype.concat__sc_IterableOnce__sc_SetOps = (function(that) {
   return this.concat__sc_IterableOnce__sci_TreeSet(that)
@@ -74911,6 +75035,9 @@ $c_scm_BitSet.prototype.flatMap__F1__O = (function(f) {
 $c_scm_BitSet.prototype.flatten__F1__O = (function(toIterableOnce) {
   return $f_sc_StrictOptimizedIterableOps__flatten__F1__O(this, toIterableOnce)
 });
+$c_scm_BitSet.prototype.filter__F1__O = (function(pred) {
+  return this.filterImpl__F1__Z__scm_BitSet(pred, false)
+});
 $c_scm_BitSet.prototype.dropRight__I__O = (function(n) {
   return $f_sc_StrictOptimizedIterableOps__dropRight__I__O(this, n)
 });
@@ -75090,6 +75217,23 @@ $c_scm_BitSet.prototype.subsetOf__sc_Set__Z = (function(that) {
   } else {
     return $f_sc_IterableOnceOps__forall__F1__Z(this, that)
   }
+});
+$c_scm_BitSet.prototype.filterImpl__F1__Z__scm_BitSet = (function(pred, isFlipped) {
+  var i = (((-1) + this.nwords__I()) | 0);
+  var newArray = null;
+  while ((i >= 0)) {
+    var t = $m_sc_BitSetOps$().computeWordForFilter__F1__Z__J__I__J(pred, isFlipped, this.word__I__J(i), i);
+    var lo = t.RTLong__f_lo;
+    var hi = t.RTLong__f_hi;
+    if ((!((lo === 0) && (hi === 0)))) {
+      if ((newArray === null)) {
+        newArray = new $ac_J(((1 + i) | 0))
+      };
+      $n(newArray).set(i, new $c_RTLong(lo, hi))
+    };
+    i = (((-1) + i) | 0)
+  };
+  return ((newArray === null) ? $ct_scm_BitSet__(new $c_scm_BitSet()) : this.fromBitMaskNoCopy__AJ__scm_BitSet(newArray))
 });
 $c_scm_BitSet.prototype.withFilter__F1__sc_WithFilter = (function(p) {
   return new $c_sc_SortedSetOps$WithFilter(this, p)

@@ -107,7 +107,9 @@ object Semantics extends SOS[GAct,St]:
             rset <- rcvs combinations rsize
             // only if all non-empty sets in sset are represented in rset and vice-versa!
             if sset.forall( (_,_,tos)   => tos.isEmpty   || tos==rset.map(_._1).toSet) &&
-               rset.forall( (_,_,froms) => froms.isEmpty || froms==sset.map(_._1).toSet)
+               rset.forall( (_,_,froms) => froms.isEmpty || froms==sset.map(_._1).toSet) &&
+               // and if the sets of agents sending and receiving are disjoint
+               (sset.map(_._1).toSet intersect rset.map(_._1).toSet).isEmpty
         yield {
           (a,sset,rset)
         }

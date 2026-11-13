@@ -54,9 +54,9 @@ object HistSemantics extends SOS[GAct,HSt]:
           List(s"    Note over a${ag.hashCode}: $a")
         case GAct.IO(a, from, to) =>
           if to.isEmpty then
-            for f<-from.toList yield s"    a${f.hashCode} ->> buffer: $a"
+            for f<-from.toList yield s"    a${f.hashCode} ->> a${f.hashCode}: $a"
           else if from.isEmpty then
-            for t<-to.toList yield s"    buffer ->> a${t.hashCode()}: $a"
+            for t<-to.toList yield s"    a${t.hashCode()} <<->> a${t.hashCode()}: $a"
           else
             for (f <- from.toList; t <- to.toList) yield
               s"    a${f.hashCode} ->> a${t.hashCode()}: $a"
