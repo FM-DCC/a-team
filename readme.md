@@ -38,7 +38,7 @@ This readme describes two ways to run/recompile/change the tool:
    - "Build LTS" depicts the full state space (up to a fixed bound). States have no names and labels describe atomic steps: either a synchronisation step involving multiple agents, a sending or receiving of a message, or an internal action.
    - "Number of stats and edges" count the total number of states and transitions (up to a fixed bound).
 
-4. Small extras can be found, e.g., a "View pretty data" widget at the bottom left part that re-prints the internal structure of the program, and a button "Hide comm-props" that modifies the behaviour of the "Well-behaved?" widget to hide some of the analyses.
+4. Small extras can be found, e.g., a "View pretty data" widget at the bottom left part that re-prints the internal structure of the program, and a button "Well-behaved" that adds a variation of the "Well-behaved?" widget that includes analyses regarding responsiveness/receptiveness.
 
 
 
