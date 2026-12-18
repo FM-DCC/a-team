@@ -8,7 +8,7 @@ lazy val ateam = project.in(file("."))
    .enablePlugins(ScalaJSPlugin)
   .settings(
     name := "A-Teams",
-    version := "0.1.0",
+    version := "0.3.0",
     scalaVersion := scala3Version,
     scalaJSUseMainModuleInitializer := true,
     Compile / mainClass := Some("ateams.frontend.Main"),
